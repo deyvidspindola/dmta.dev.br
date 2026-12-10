@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Direção C — Produto em uso</title>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#222B25;--lime:#BCDD70;--paper:#FFFFFF;--sage:#E9EEE3;--line:#D5DBCD;--muted:#5E665F}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Familjen Grotesk',sans-serif;background:var(--paper);color:var(--ink)}
+.top{display:flex;justify-content:space-between;align-items:center;padding:24px 56px}
+.top img{height:26px}
+.pill{display:flex;gap:6px;background:var(--sage);padding:6px;border-radius:999px;font-size:15px;font-weight:500}
+.pill a{padding:10px 18px;border-radius:999px} .pill a.on{background:#fff}
+.cta-s{font-weight:600;font-size:15px;background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px}
+.hero{margin:8px 24px 0;background:var(--sage);border-radius:28px;padding:72px 56px 0;overflow:hidden;position:relative;min-height:760px}
+.hero small{font-size:14px;font-weight:500;display:inline-flex;gap:10px;align-items:center}
+.hero small i{width:10px;height:10px;background:var(--lime);display:inline-block;outline:1px solid var(--ink)}
+h1{font-size:clamp(60px,9.2vw,150px);line-height:.9;letter-spacing:-.05em;font-weight:700;margin-top:24px;max-width:1150px;position:relative;z-index:2}
+.sub{display:flex;gap:40px;align-items:center;margin-top:36px;position:relative;z-index:2}
+.sub p{font-size:19px;line-height:1.5;max-width:440px}
+.btn{background:var(--lime);padding:18px 26px;border-radius:999px;font-weight:600;font-size:16px;border:1.5px solid var(--ink)}
+.frame{position:absolute;right:56px;bottom:-40px;width:500px;aspect-ratio:16/10;background:#fff;border-radius:14px;border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(34,43,37,.35);overflow:hidden;z-index:1}
+.frame .bar{height:34px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:6px;padding:0 14px}
+.frame .bar i{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.frame .bar span{margin-left:14px;font-size:12px;color:var(--muted);background:var(--sage);padding:4px 12px;border-radius:6px}
+.frame .in{height:calc(100% - 34px);background:repeating-linear-gradient(135deg,#f1f4ed 0 12px,#f7f9f4 12px 24px);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px}
+.tabs{position:absolute;right:56px;bottom:340px;display:flex;gap:8px;z-index:2;font-size:13px;font-weight:500}
+.tabs a{background:#fff;padding:8px 14px;border-radius:999px;border:1px solid var(--line)} .tabs a.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+section.proc{padding:140px 56px 120px}
+.proc h2{font-size:64px;letter-spacing:-.04em;line-height:1;font-weight:700;max-width:700px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);margin-top:72px;border-top:2px solid var(--ink)}
+.st{padding:28px 32px 0 0;position:relative}
+.st:before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;background:var(--lime);outline:2px solid var(--ink)}
+.st span{font-size:14px;color:var(--muted)}
+.st h3{font-size:28px;letter-spacing:-.02em;margin-top:10px}
+.st p{font-size:16px;line-height:1.5;color:var(--muted);margin-top:12px;max-width:260px}
+.mm{display:none}
+@media (max-width:700px){
+ .top{padding:16px 20px} .top img{height:20px} .pill,.cta-s{display:none}
+ .mm{display:flex;width:40px;height:40px;border-radius:50%;background:var(--sage);align-items:center;justify-content:center}
+ .hero{margin:0 10px;border-radius:22px;padding:36px 20px 0;min-height:700px}
+ h1{font-size:14.2vw;margin-top:16px}
+ .sub{flex-direction:column;align-items:stretch;gap:22px;margin-top:22px}
+ .sub p{font-size:17px}
+ .btn{text-align:center}
+ .tabs{display:none}
+ .hero{min-height:auto} .frame{position:relative;right:auto;bottom:auto;width:calc(100% + 40px);margin:36px 0 -24px}
+}
+</style></head><body>
+<div class="top"><img src="dmta-logo.png" alt="dmta."><nav class="pill"><a class="on">Início</a><a>Serviços</a><a>Projetos</a><a>Contato</a></nav><a class="cta-s">WhatsApp</a><a class="mm">☰</a></div>
+<div class="hero">
+<small><i></i>Desenvolvimento web · Paulínia, SP</small>
+<h1>Sites e sistemas feitos para a rotina da sua empresa.</h1>
+<div class="sub"><p>Do site institucional ao sistema sob medida, com contato direto do planejamento à entrega.</p><a class="btn">Conversar pelo WhatsApp ↗</a></div>
+<div class="tabs"><a class="on">Emprega Paulínia</a><a>Links na Bio</a><a>MyChurch</a></div>
+<div class="frame"><div class="bar"><i></i><i></i><i></i><span>empregapaulinia…</span></div><div class="in">captura real do projeto (16:10)</div></div>
+</div>
+<section class="proc"><h2>Da conversa à entrega.</h2>
+<div class="steps">
+<div class="st"><span>01</span><h3>Entender</h3><p>Conversamos sobre a empresa, os objetivos e o que precisa ser resolvido.</p></div>
+<div class="st"><span>02</span><h3>Definir</h3><p>Alinhamos funcionalidades, etapas e o escopo da proposta.</p></div>
+<div class="st"><span>03</span><h3>Construir</h3><p>Você acompanha as prévias e valida decisões durante o desenvolvimento.</p></div>
+<div class="st"><span>04</span><h3>Entregar</h3><p>Publicamos e orientamos o uso. Suporte e evolução são combinados.</p></div>
+</div></section>
+</body></html>

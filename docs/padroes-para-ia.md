@@ -1,6 +1,6 @@
 # Padrões públicos para IA
 
-A biblioteca estática fica em `public/padroes/`. Não exige Node, banco ou servidor MCP na hospedagem. O deploy deve copiar essa pasta para a raiz pública do domínio, assim como os demais assets. O script `scripts/sync-public-assets.sh` já inclui essa cópia para a estrutura HostGator existente.
+A biblioteca estática fica em `public/padroes/`. Não exige Node, banco ou servidor MCP na hospedagem. Ela fica em `public/padroes/` do projeto Next na raiz. O `npm run build` inclui a biblioteca em `out/padroes/`, publicada junto com o restante do build pelo GitHub Actions; veja [deploy.md](deploy.md).
 
 URLs após publicar:
 

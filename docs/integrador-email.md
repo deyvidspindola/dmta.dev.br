@@ -1,3 +1,5 @@
+> **Histórico do Laravel removido.** O site Next é estático: o formulário abre o WhatsApp com a mensagem pronta e não envia e-mail nem usa este integrador. As instruções abaixo documentam apenas o sistema anterior.
+
 # Formulário de contato — integrador DMTA
 
 O formulário usa POST HTTPS `/api/v1/emails` no integrador. O relay antigo e o fallback de envio pelo mailer local foram removidos desse fluxo.

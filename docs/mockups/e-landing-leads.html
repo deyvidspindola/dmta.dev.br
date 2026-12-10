@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direção E — Landing page para leads</title>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#222b25;--soft:#4f5a52;--lime:#bcdd70;--sage:#e8ede2;--sage-deep:#dbe3d2;--line:#d3dacb;--paper:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Familjen Grotesk',sans-serif;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+.btn{display:inline-flex;align-items:center;gap:12px;border-radius:999px;padding:18px 28px;font-weight:600;font-size:17px;border:1.5px solid var(--ink);white-space:nowrap}
+.btn.lime{background:var(--lime)}
+.btn.ink{background:var(--ink);color:#fff}
+.u{text-decoration:underline;text-decoration-color:var(--lime);text-decoration-thickness:2px;text-underline-offset:6px;font-weight:600}
+.n{font-size:14px;color:var(--soft);font-weight:500}
+
+/* Cabeçalho enxuto: só marca e contato */
+.top{display:flex;align-items:center;justify-content:space-between;padding:22px 56px}
+.top .logo{height:26px}
+.top .right{display:flex;align-items:center;gap:28px;font-size:15px;font-weight:500}
+.top .wa{font-weight:600;font-size:15px;background:var(--ink);color:#fff;padding:13px 22px;border-radius:999px}
+
+/* Primeira tela */
+.hero{margin:0 24px;background:var(--sage);border-radius:28px;padding:64px 56px 0;position:relative;overflow:hidden;min-height:780px}
+.kicker{font-size:14px;font-weight:500;display:inline-flex;gap:10px;align-items:center}
+.kicker i{width:12px;height:12px;background:var(--lime);border:1.5px solid var(--ink);border-radius:3px}
+h1{font-size:128px;line-height:.86;letter-spacing:-.058em;font-weight:700;margin-top:30px;max-width:900px;position:relative;z-index:2}
+h1 em{font-style:normal;background:linear-gradient(transparent 70%,var(--lime) 70%,var(--lime) 94%,transparent 94%)}
+.lede{font-size:21px;line-height:1.5;max-width:520px;margin-top:34px}
+.ctas{display:flex;gap:14px;margin-top:34px;align-items:center}
+.ctas .note{font-size:14px;color:var(--soft);margin-left:8px;max-width:180px;line-height:1.4}
+
+/* Prova visual: trabalhos reais compostos como dispositivos */
+.devices{position:absolute;right:56px;bottom:0;width:620px;height:520px}
+.laptop{position:absolute;right:0;bottom:0;width:540px;border-radius:14px 14px 0 0;border:1px solid var(--line);overflow:hidden;background:#fff;box-shadow:0 40px 80px -40px rgba(34,43,37,.55)}
+.laptop .bar{height:34px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:7px;padding:0 14px}
+.laptop .bar i{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.laptop .bar span{margin-left:10px;font-size:11px;color:var(--soft);background:var(--sage);padding:3px 10px;border-radius:5px}
+.phone{position:absolute;left:0;bottom:40px;width:176px;border-radius:26px;border:6px solid var(--ink);overflow:hidden;background:#fff;box-shadow:0 30px 60px -30px rgba(34,43,37,.6);z-index:3}
+.phone img{width:100%;height:auto}
+.tag{position:absolute;z-index:4;background:#fff;border:1.5px solid var(--ink);border-radius:999px;padding:9px 16px;font-size:13px;font-weight:600;display:flex;gap:8px;align-items:center}
+.tag i{width:8px;height:8px;border-radius:50%;background:#25d366}
+
+/* Faixa de prova logo abaixo */
+.proof{display:flex;align-items:center;gap:36px;padding:28px 80px;border-bottom:1px solid var(--line);margin:0 24px}
+.proof .lbl{font-size:14px;color:var(--soft);font-weight:500;white-space:nowrap}
+.proof .items{display:flex;gap:40px;font-size:20px;font-weight:700;letter-spacing:-.02em}
+.proof .items span{display:flex;align-items:center;gap:10px}
+.proof .items small{font-size:13px;font-weight:500;color:var(--soft);letter-spacing:0}
+
+/* O que o site faz pela empresa */
+.sec{padding:120px 80px 0}
+.sec h2{font-size:80px;letter-spacing:-.05em;line-height:.92;font-weight:700;max-width:900px}
+.sec .intro{font-size:19px;line-height:1.5;color:var(--soft);max-width:560px;margin-top:22px}
+.gains{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:64px}
+.gains div{border-top:1.5px solid var(--ink);padding-top:22px}
+.gains b{display:block;font-size:30px;letter-spacing:-.03em;line-height:1.05;margin-top:14px}
+.gains p{font-size:17px;line-height:1.55;color:var(--soft);margin-top:12px}
+
+/* Ofertas */
+.offers{margin-top:64px;border-top:1.5px solid var(--ink)}
+.offer{display:grid;grid-template-columns:60px 1.1fr 1.4fr 200px;gap:32px;align-items:center;padding:28px 0;border-bottom:1px solid var(--line)}
+.offer b{font-size:34px;letter-spacing:-.035em;font-weight:700}
+.offer p{font-size:17px;line-height:1.5;color:var(--soft)}
+.offer .go{justify-self:end}
+.offer.hl{background:var(--lime);margin:0 -24px;padding:28px 24px;border-radius:16px;border-bottom-color:transparent}
+.offer.hl p{color:var(--ink)}
+
+/* Trabalhos como prova */
+.works{margin:120px 24px 0;background:var(--sage);border-radius:28px;padding:72px 56px}
+.works-head{display:flex;justify-content:space-between;align-items:end;gap:40px}
+.works-head h2{font-size:64px;letter-spacing:-.045em;line-height:.95;font-weight:700;max-width:640px}
+.works-head p{font-size:17px;line-height:1.5;color:var(--soft);max-width:380px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:44px}
+.work .shot{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.work .shot img{aspect-ratio:1240/706;object-fit:cover;object-position:top}
+.work b{display:block;font-size:20px;letter-spacing:-.02em;margin-top:14px}
+.work span{font-size:14px;color:var(--soft)}
+.work .d{display:block;margin-top:6px;font-size:14px}
+
+/* Como funciona */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:56px}
+.steps div{border-top:1.5px solid var(--ink);padding-top:18px}
+.steps b{display:block;font-size:26px;letter-spacing:-.025em;margin-top:10px}
+.steps p{font-size:16px;line-height:1.5;color:var(--soft);margin-top:8px}
+
+/* Dúvidas */
+.faq{display:grid;grid-template-columns:5fr 7fr;gap:64px;padding:120px 80px 0}
+.faq h2{font-size:64px;letter-spacing:-.045em;line-height:.95;font-weight:700}
+.faq .side{font-size:17px;line-height:1.5;color:var(--soft);margin-top:20px;max-width:360px}
+.q{border-bottom:1px solid var(--line);padding:24px 0}
+.q:first-child{border-top:1.5px solid var(--ink)}
+.q .t{display:flex;justify-content:space-between;font-size:22px;font-weight:600;letter-spacing:-.02em}
+.q .t span{font-weight:400}
+.q p{font-size:17px;line-height:1.55;color:var(--soft);margin-top:12px;max-width:600px}
+
+/* Formulário final */
+.final{margin:120px 24px 0;background:var(--lime);border-radius:28px;padding:72px 56px;display:grid;grid-template-columns:1fr 520px;gap:64px}
+.final h2{font-size:92px;letter-spacing:-.055em;line-height:.88;font-weight:700}
+.final .sub{font-size:19px;line-height:1.5;margin-top:26px;max-width:440px}
+.final .direct{margin-top:40px;display:flex;flex-direction:column;gap:12px;font-size:17px}
+.final .direct small{font-size:13px;display:block;opacity:.75}
+.form{background:#fff;border:1.5px solid var(--ink);border-radius:22px;padding:30px}
+.form h3{font-size:26px;letter-spacing:-.03em;font-weight:700}
+.field{margin-top:16px}
+.field label{display:block;font-size:13px;font-weight:600;margin-bottom:7px}
+.input{border:1.5px solid var(--line);border-radius:12px;padding:14px 16px;font-size:16px;color:#8a948c}
+.input.tall{height:90px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);border-radius:999px;padding:9px 14px;font-size:14px;font-weight:500}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.send{margin-top:20px;background:var(--ink);color:#fff;border-radius:999px;padding:18px 22px;font-weight:600;font-size:16px;display:flex;justify-content:space-between}
+.form .legal{font-size:13px;color:var(--soft);margin-top:12px}
+
+.foot{display:flex;justify-content:space-between;padding:32px 80px 40px;font-size:14px;color:var(--soft)}
+.float{position:absolute;right:28px;width:60px;height:60px;border-radius:50%;background:#25d366;box-shadow:0 12px 30px -8px rgba(34,43,37,.45);display:flex;align-items:center;justify-content:center}
+.float svg{width:28px;height:28px;fill:#fff}
+
+/* Celular */
+body.m .top{padding:16px 18px}
+body.m .top .logo{height:22px}
+body.m .top .right a{display:none}
+body.m .top .wa{padding:11px 16px;font-size:14px}
+body.m .hero{margin:0 10px;padding:32px 20px 0;border-radius:22px;min-height:0}
+body.m h1{font-size:60px;margin-top:20px}
+body.m .lede{font-size:17px;margin-top:22px}
+body.m .ctas{flex-direction:column;align-items:stretch;margin-top:26px}
+body.m .ctas .btn{justify-content:space-between}
+body.m .ctas .note{margin:4px 0 0;max-width:none;text-align:center}
+body.m .devices{position:relative;right:auto;width:auto;height:280px;margin:36px 0 0}
+body.m .laptop{width:300px;right:0}
+body.m .phone{width:110px;left:0;bottom:20px;border-width:4px;border-radius:18px}
+body.m .phone img{height:auto}
+body.m .tag{font-size:12px;padding:7px 12px}
+body.m .proof{margin:0 10px;padding:22px 10px;flex-direction:column;align-items:flex-start;gap:12px}
+body.m .proof .items{flex-wrap:wrap;gap:10px 22px;font-size:17px}
+body.m .proof .items small{display:none}
+body.m .sec{padding:72px 20px 0}
+body.m .sec h2{font-size:46px}
+body.m .sec .intro{font-size:16px}
+body.m .gains{grid-template-columns:1fr;gap:28px;margin-top:36px}
+body.m .gains b{font-size:25px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <img class="logo" src="../../web/public/brand/dmta-wordmark.svg" alt="DMTA">
+  <div class="right">
+    <a>Trabalhos</a><a>Como funciona</a><a>Dúvidas</a>
+    <span class="wa">Falar no WhatsApp</span>
+  </div>
+</header>
+
+<section class="hero">
+  <span class="kicker"><i></i>Sites, landing pages e sistemas · Paulínia, SP</span>
+  <h1>O site que faz o cliente <em>chamar</em> você.</h1>
+  <p class="lede">A DMTA cria sites e landing pages pensados para gerar contatos: WhatsApp a um toque, formulário de orçamento e página rápida para aparecer no Google.</p>
+  <div class="ctas">
+    <span class="btn lime">Quero um orçamento <span>→</span></span>
+    <span class="btn">Ver trabalhos</span>
+    <span class="note">Primeira conversa sem compromisso.</span>
+  </div>
+
+  <div class="devices">
+    <div class="laptop">
+      <div class="bar"><i></i><i></i><i></i><span>empregapaulinia.com.br</span></div>
+      <img src="../../web/public/images/projetos/emprega-paulinia-1240.webp" alt="">
+    </div>
+    <div class="phone"><img src="marquei-celular.webp" alt=""></div>
+    <span class="tag" style="left:120px;top:40px"><i></i>Nova conversa no WhatsApp</span>
+  </div>
+</section>
+
+<div class="proof">
+  <span class="lbl">Projetos da DMTA no ar</span>
+  <div class="items">
+    <span>Marquei <small>agenda online</small></span>
+    <span>Emprega Paulínia <small>portal de empregos</small></span>
+    <span>Links na Bio <small>páginas personalizadas</small></span>
+    <span>MyChurch <small>páginas para igrejas</small></span>
+  </div>
+</div>
+
+<section class="sec">
+  <span class="n">Por que um site da DMTA</span>
+  <h2>Feito para a visita virar conversa.</h2>
+  <p class="intro">Não basta estar no ar. Cada página é planejada para que o visitante entenda o que você faz e encontre rápido como falar com você.</p>
+  <div class="gains">
+    <div><span class="n">01</span><b>Contato em um toque</b><p>Botão de WhatsApp sempre à mão e formulário de orçamento que chega organizado para você responder.</p></div>
+    <div><span class="n">02</span><b>Encontrado no Google</b><p>Página leve, rápida no celular e com a estrutura que os buscadores pedem, desde o primeiro dia.</p></div>
+    <div><span class="n">03</span><b>Alguém cuidando depois</b><p>Ajustes, novas páginas e integrações com quem construiu o site. Você não fica sozinho depois da entrega.</p></div>
+  </div>
+
+  <div class="offers">
+    <div class="offer hl"><span class="n">01</span><b>Landing page</b><p>Para uma campanha, um serviço ou um lançamento. Uma página com um único objetivo: o contato.</p><span class="btn ink go">Quero esta →</span></div>
+    <div class="offer"><span class="n">02</span><b>Site institucional</b><p>Para apresentar a empresa, os serviços e as formas de contato com credibilidade.</p><span class="btn go">Quero este →</span></div>
+    <div class="offer"><span class="n">03</span><b>Loja virtual</b><p>Para vender produtos pela internet, com catálogo, pagamento e gestão de pedidos.</p><span class="btn go">Quero esta →</span></div>
+    <div class="offer"><span class="n">04</span><b>Sistema sob medida</b><p>Para organizar uma rotina da empresa: agenda, cadastro, painel ou integração.</p><span class="btn go">Quero este →</span></div>
+  </div>
+</section>
+
+<section class="works">
+  <div class="works-head">
+    <h2>Trabalhos que já estão funcionando</h2>
+    <p>Sites e plataformas desenvolvidos e mantidos pela DMTA. Clique para ver cada um no ar.</p>
+  </div>
+  <div class="grid">
+    <div class="work"><div class="shot"><img src="../../web/public/images/projetos/marquei-640.webp" alt=""></div><b>Marquei</b><span>Agenda online para salões</span><span class="d u">usemarquei.com.br ↗</span></div>
+    <div class="work"><div class="shot"><img src="../../web/public/images/projetos/emprega-paulinia-640.webp" alt=""></div><b>Emprega Paulínia</b><span>Portal de empregos</span><span class="d u">empregapaulinia.com.br ↗</span></div>
+    <div class="work"><div class="shot"><img src="../../web/public/images/projetos/links-na-bio-640.webp" alt=""></div><b>Links na Bio</b><span>Páginas personalizadas</span><span class="d u">linksnabio.app.br ↗</span></div>
+    <div class="work"><div class="shot"><img src="../../web/public/images/projetos/mychurch-640.webp" alt=""></div><b>MyChurch</b><span>Páginas para igrejas</span><span class="d u">mychurch.com.br ↗</span></div>
+  </div>
+  <div class="steps">
+    <div><span class="n">01</span><b>Você chama</b><p>Pelo WhatsApp ou pelo formulário, contando o que precisa.</p></div>
+    <div><span class="n">02</span><b>Proposta</b><p>Alinhamos o escopo, as etapas e o investimento.</p></div>
+    <div><span class="n">03</span><b>Construção</b><p>Você acompanha as prévias e aprova antes de publicar.</p></div>
+    <div><span class="n">04</span><b>No ar</b><p>Publicamos, orientamos o uso e seguimos cuidando.</p></div>
+  </div>
+</section>
+
+<section class="faq">
+  <div>
+    <h2>Dúvidas comuns</h2>
+    <p class="side">Não encontrou a sua? Pergunte pelo WhatsApp, a resposta vem de quem desenvolve.</p>
+  </div>
+  <div>
+    <div class="q"><div class="t">Quanto custa um site?<span>−</span></div><p>Depende do tipo de página e do que ela precisa fazer. Depois de uma conversa rápida, você recebe uma proposta com escopo e valor fechados.</p></div>
+    <div class="q"><div class="t">Quanto tempo leva?<span>+</span></div></div>
+    <div class="q"><div class="t">Preciso ter domínio e hospedagem?<span>+</span></div></div>
+    <div class="q"><div class="t">Consigo atualizar o conteúdo depois?<span>+</span></div></div>
+    <div class="q"><div class="t">Vocês cuidam do site depois de publicado?<span>+</span></div></div>
+  </div>
+</section>
+
+<section class="final" style="position:relative">
+  <div>
+    <h2>Vamos conversar sobre o seu projeto?</h2>
+    <p class="sub">Conte o que você precisa. A DMTA responde pelo WhatsApp com os próximos passos.</p>
+    <div class="direct">
+      <p><small>WhatsApp</small><b>(19) 98262-4408</b></p>
+      <p><small>E-mail</small><b>contato@dmta.dev.br</b></p>
+    </div>
+  </div>
+  <div class="form">
+    <h3>Pedir orçamento</h3>
+    <div class="field">
+      <label>O que você precisa?</label>
+      <div class="chips"><span class="chip on">Landing page</span><span class="chip">Site</span><span class="chip">Loja virtual</span><span class="chip">Sistema</span><span class="chip">Ainda não sei</span></div>
+    </div>
+    <div class="two">
+      <div class="field"><label>Nome</label><div class="input">Seu nome</div></div>
+      <div class="field"><label>WhatsApp</label><div class="input">(19) 9 0000-0000</div></div>
+    </div>
+    <div class="field"><label>Conte em poucas palavras</label><div class="input tall">Ex.: página para divulgar a clínica e receber agendamentos</div></div>
+    <div class="send">Enviar pedido <span>→</span></div>
+    <p class="legal">Seus dados são usados só para responder ao pedido. Política de privacidade.</p>
+  </div>
+</section>
+
+<footer class="foot"><span>© 2026 Dmta Soluções em Tecnologia LTDA · Paulínia, SP</span><span>Política de privacidade</span></footer>
+
+<script>
+  // Botão flutuante de WhatsApp, posicionado no fim da primeira tela da captura.
+  const f = document.createElement("span");
+  f.className = "float";
+  f.innerHTML = '<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 13.9c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 .9c.3.1.4.2.5.3 0 .2 0 .7-.2 1.4z"/></svg>';
+  document.body.style.position = "relative";
+  document.body.appendChild(f);
+  const mobile = location.search.includes("m=1");
+  if (mobile) {
+    document.body.classList.add("m");
+    document.querySelector(".top .wa").textContent = "WhatsApp";
+  }
+  f.style.top = (mobile ? 1460 : 880) + "px";
+  f.style.right = mobile ? "16px" : "28px";
+</script>
+</body>
+</html>

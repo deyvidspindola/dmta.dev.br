@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instagram DMTA plano</title>
+<meta name="claude:search" content="Plano de conteúdo de Instagram para uma empresa de desenvolvimento web: estratégia, pilares, calendário de quatro semanas, doze posts com prévia visual, texto dos slides e legenda, e sequências de stories com enquetes e caixinhas. Visual em verde-sálvia, grafite e verde-limão, com prévias de feed em formato 4:5 e stories 9:16.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: plano de marketing para o dono da empresa executar semana a semana
+   IDEA o próprio perfil da DMTA no Instagram, já preenchido, com a pauta impressa ao lado
+   PICTURE grade do perfil com as 12 capas na ordem em que aparecem, dentro de uma moldura de celular
+   COLOUR marca do site: sálvia #e8ede2, grafite #222b25, limão #bcdd70, branco
+   TYPE Familjen Grotesk (a fonte do site) em títulos e texto
+   LAYOUT laptop: título e decisões à esquerda, celular com a grade à direita; celular: título, grade, decisões */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161c18);--ink:light-dark(#222b25,#e8ede2);--soft:light-dark(#4f5a52,#b5c0b3);--sage:light-dark(#e8ede2,#1f2721);--line:light-dark(#d3dacb,#33403a);--lime:#bcdd70;--limed:#a9cc55;--g:#222b25;--s:#e8ede2}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Familjen Grotesk",ui-sans-serif,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 18px;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.08;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+h3{font-size:20px;line-height:1.2;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.lead{font-size:19px;color:var(--soft)}
+.hero{background:var(--sage)}
+.top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center}
+.keys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.key{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.key b{display:block;font-size:26px;line-height:1.1}
+.key span{color:var(--soft);font-size:14px}
+.phone{background:var(--g);border-radius:38px;padding:14px;max-width:400px;margin-inline:auto;width:100%;box-shadow:0 2px 0 #0003}
+.scr{background:#fff;color:var(--g);border-radius:26px;overflow:hidden}
+.prof{display:flex;gap:14px;align-items:center;padding:16px 14px 10px}
+.av{width:64px;height:64px;border-radius:50%;background:var(--lime);display:grid;place-items:center;font-weight:700;font-size:17px;border:2px solid var(--g);flex:none}
+.prof small{display:block;color:#4f5a52;font-size:13px;line-height:1.35}
+.hl{display:flex;gap:10px;padding:4px 14px 12px;overflow-x:auto}
+.hl i{font-style:normal;font-size:13px;text-align:center;flex:none}
+.hl i::before{content:"";display:block;width:44px;height:44px;border-radius:50%;margin:0 auto 4px;background:var(--s);border:1.5px solid #bcc7b6}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+.nav{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
+.nav a{flex:none;color:var(--ink);text-decoration:none;padding:10px 14px;border-radius:999px;border:1px solid var(--line);font-size:15px}
+.nav a:hover,.nav a:focus-visible{background:var(--lime);color:var(--g);outline:none}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+html{scroll-padding-top:72px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:20px}
+.card{border:1px solid var(--line);border-radius:16px;padding:18px;background:var(--bg)}
+.card p{font-size:15px;color:var(--soft);margin:0}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--lime);color:var(--g);margin-bottom:10px}
+.t-ed{background:#fff;border:1px solid var(--g)}.t-pj{background:var(--s);border:1px solid #bcc7b6}.t-bs{background:var(--g);color:var(--lime)}.t-ct{background:var(--limed)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--soft)}
+td.d{white-space:nowrap;font-weight:600}
+/* covers */
+.cv{aspect-ratio:4/5;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:9%;font-weight:700;letter-spacing:-.02em;container-type:inline-size}
+.cv .h{font-size:11cqi;line-height:1.02;text-wrap:balance}
+.cv .m{display:flex;justify-content:space-between;align-items:center;font-size:5.4cqi;font-weight:600;letter-spacing:0}
+.cv .m i{width:4.4cqi;height:4.4cqi;background:currentColor;display:inline-block;margin-right:2cqi}
+.cv .k{font-size:5.4cqi;font-weight:600;letter-spacing:0;opacity:.8}
+.c-sv{background:var(--g);color:var(--lime)}.c-ed{background:var(--lime);color:var(--g)}.c-pj{background:var(--s);color:var(--g)}.c-bs{background:#fff;color:var(--g)}.c-ct{background:var(--limed);color:var(--g)}
+.c-pj::after{content:"";position:absolute;right:-12%;bottom:-8%;width:62%;aspect-ratio:1/2;background:#fff;border:2px solid var(--g);border-radius:12%;transform:rotate(-8deg)}
+.c-pj .m{position:relative;z-index:1}
+.c-ed::after{content:"";position:absolute;inset:auto -10% -30% auto;width:60%;aspect-ratio:1;border:2.5cqi solid var(--g);border-radius:50%;opacity:.12}
+/* post list */
+.post{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(18px,3vw,36px);padding:28px 0;border-top:1px solid var(--line)}
+.post .cv{border-radius:12px;border:1px solid var(--line)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:14px;color:var(--soft);margin-bottom:6px}
+.meta .tag{margin:0}
+ol.sl{margin:8px 0 14px;padding-left:22px}
+ol.sl li{margin:3px 0}
+.cap{background:var(--sage);border-radius:12px;padding:14px 16px;white-space:pre-line;font-size:15px;position:relative}
+.cap .hs{display:block;color:var(--soft);margin-top:8px}
+button{font:inherit;font-size:14px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer;margin-top:10px}
+button:hover{background:var(--lime);color:var(--g);border-color:var(--g)}
+button:focus-visible{outline:3px solid var(--limed);outline-offset:2px}
+/* stories */
+.seq{padding:26px 0;border-top:1px solid var(--line)}
+.frames{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:14px}
+.st{aspect-ratio:9/16;border-radius:14px;padding:12% 10%;display:flex;flex-direction:column;gap:8%;font-weight:600;line-height:1.2;container-type:inline-size;border:1px solid var(--line)}
+.st .x{font-size:10.5cqi;font-weight:700;letter-spacing:-.01em;text-wrap:balance}
+.st .sk{margin-top:auto;background:#fff;color:var(--g);border-radius:8cqi;padding:7cqi;font-size:8cqi;text-align:center;box-shadow:0 1px 0 #0002}
+.st .sk b{display:block;margin-top:4cqi;background:var(--s);border-radius:5cqi;padding:4cqi;font-weight:600}
+.st .bar{display:flex;gap:3cqi;margin-bottom:2%}.st .bar i{flex:1;height:1.5cqi;background:currentColor;opacity:.35;border-radius:2px}.st .bar i.on{opacity:1}
+.week{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:18px}
+.day{background:var(--sage);border-radius:14px;padding:14px}
+.day b{display:block;font-size:17px}
+.day span{font-size:14px;color:var(--soft)}
+.note{font-size:14px;color:var(--soft)}
+ul.ck{padding-left:20px;margin:8px 0}ul.ck li{margin:4px 0}
+footer{background:var(--g);color:var(--s)}
+footer a{color:var(--lime)}
+@media(max-width:900px){.week{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
+@media(max-width:760px){.top{grid-template-columns:minmax(0,1fr)}.post{grid-template-columns:minmax(0,1fr)}.post .cv{max-width:300px}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;text-align:right}.stack td::before{content:attr(data-l);color:var(--soft);text-align:left}.keys{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<section class="band hero" id="inicio">
+ <div class="in top">
+  <div>
+   <h1>Instagram da DMTA: 12 posts e uma rotina de stories para as primeiras 4 semanas</h1>
+   <p class="lead">O perfil existe para levar dono de pequena e média empresa de Paulínia e região até uma conversa no WhatsApp. Cada post mostra um serviço, um projeto real da DMTA ou uma dica que resolve um problema do dia a dia, e termina no mesmo convite.</p>
+   <div class="keys">
+    <div class="key"><b>3 posts</b><span>por semana: segunda, quarta e sexta</span></div>
+    <div class="key"><b>5 dias</b><span>de stories, de 3 a 6 telas por dia</span></div>
+    <div class="key"><b>5 pilares</b><span>serviços, educativo, projetos, bastidores e convite</span></div>
+    <div class="key"><b>1 ação</b><span>conversa no WhatsApp (19) 98262-4408</span></div>
+   </div>
+  </div>
+  <div class="phone" aria-label="Prévia do perfil com os 12 posts">
+   <div class="scr">
+    <div class="prof"><div class="av">DMTA</div><div><b>dmta.com.br</b><small>DMTA | Sites e Sistemas Web<br>Desenvolvimento de sites e sistemas web para empresas.<br>Projetos sob medida em Paulínia, SP.<br>Solicite seu orçamento no site:<br><b>dmta.com.br</b></small></div></div>
+    <div class="hl"><i>Sobre</i><i>Serviços</i><i>Projetos</i><i>Processo</i><i>Contato</i></div>
+    <div class="grid" id="grid"></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<nav class="nav" aria-label="Seções"><a href="#estrategia">Estratégia</a><a href="#calendario">Calendário</a><a href="#posts">Posts</a><a href="#stories">Stories</a><a href="#perfil">Perfil e destaques</a><a href="#medir">Como medir</a></nav>
+
+<section class="band" id="estrategia"><div class="in">
+ <h2>Cinco pilares, cada um com uma função no funil</h2>
+ <p>Os pilares vêm direto do site: os cinco serviços, os quatro projetos próprios e as quatro etapas de trabalho. Nenhum post depende de depoimento ou número que a DMTA ainda não tenha.</p>
+ <div class="cols" id="pilares"></div>
+ <div class="cols">
+  <div class="card"><h3>Para quem falamos</h3><p>Donos e gestores de salões, clínicas, comércios, prestadores de serviço e igrejas da região de Campinas que ainda organizam o negócio em planilha, caderno e conversa de WhatsApp.</p></div>
+  <div class="card"><h3>Tom de voz</h3><p>O mesmo do site: frases curtas, sem jargão técnico, falando de rotina e resultado prático. "Sistema web" sempre vem com o exemplo do problema que ele resolve.</p></div>
+  <div class="card"><h3>Identidade visual</h3><p>Fonte Familjen Grotesk, fundo sálvia #e8ede2, grafite #222b25 e limão #bcdd70, como no site. Cada pilar tem uma capa de cor fixa para o feed ficar organizado em grade.</p></div>
+ </div>
+</div></section>
+
+<section class="band" id="calendario" style="background:var(--sage)"><div class="in">
+ <h2>Calendário de 11 de janeiro a 5 de fevereiro de 2027</h2>
+ <p>Começar depois das festas evita publicar na semana de menor atenção do ano. Postar entre 11h e 13h ou entre 18h e 20h; ajustar pelos horários que o Insights mostrar depois de duas semanas.</p>
+ <div class="scroll"><table class="stack" id="cal"><thead><tr><th>Data</th><th>Formato</th><th>Pilar</th><th>Post</th><th>Stories do dia</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band" id="posts"><div class="in">
+ <h2>Os 12 posts, com texto de cada slide e legenda pronta</h2>
+ <p class="note">As capas abaixo são prévias de composição; produzir em 1080 × 1350 px. Reels em 1080 × 1920 com a capa no centro 4:5.</p>
+ <div id="lista"></div>
+</div></section>
+
+<section class="band" id="stories" style="background:var(--sage)"><div class="in">
+ <h2>Stories: uma rotina fixa por dia da semana e cinco sequências prontas</h2>
+ <p>Stories são para conversa, não para alcance: cada dia tem um tipo de figurinha que pede resposta. Toda resposta recebida vira conversa no direct, e no direct o convite é o WhatsApp.</p>
+ <div class="week" id="semana"></div>
+ <div id="seqs" style="margin-top:28px"></div>
+</div></section>
+
+<section class="band" id="perfil"><div class="in">
+ <h2>Perfil e destaques ajustados antes do primeiro post</h2>
+ <div class="cols">
+  <div class="card"><h3>Bio</h3><p style="white-space:pre-line">Usuário: @dmta.com.br
+Nome: DMTA | Sites e Sistemas Web
+Desenvolvimento de sites e sistemas web para empresas.
+Projetos sob medida em Paulínia, SP.
+Solicite seu orçamento no site:
+Link: dmta.com.br/?utm_source=instagram</p></div>
+  <div class="card"><h3>Conta e botões</h3><p>Conta comercial, categoria "Desenvolvedor de software" ou "Serviço de Internet". Ativar o botão de contato para WhatsApp com a mensagem "Olá! Vim pelo Instagram da DMTA" para separar esses contatos dos que vêm do site.</p></div>
+  <div class="card"><h3>Link da bio</h3><p>Uma alternativa é usar uma página do Links na Bio da própria DMTA com WhatsApp, site e os quatro projetos. Assim o perfil também mostra o produto funcionando.</p></div>
+ </div>
+ <div class="scroll" style="margin-top:20px"><table class="stack" id="dest"><thead><tr><th>Destaque</th><th>O que guardar</th><th>Vem de</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band" id="medir" style="background:var(--sage)"><div class="in">
+ <h2>Medir conversas, não curtidas</h2>
+ <p>Revisar toda sexta em 15 minutos e anotar numa planilha simples. Depois das 4 semanas, repetir os formatos que mais geraram conversa e cortar o que só gerou curtida.</p>
+ <div class="scroll"><table class="stack"><thead><tr><th>O que olhar</th><th>Onde</th><th>Por que importa</th></tr></thead><tbody>
+  <tr><td data-l="O que olhar">Conversas no WhatsApp com "Vim pelo Instagram"</td><td data-l="Onde">WhatsApp Business</td><td data-l="Por que importa">É o resultado que paga o esforço</td></tr>
+  <tr><td data-l="O que olhar">Toques no link e no botão de contato</td><td data-l="Onde">Insights do perfil</td><td data-l="Por que importa">Mostra se a bio e os CTAs funcionam</td></tr>
+  <tr><td data-l="O que olhar">Salvamentos e compartilhamentos</td><td data-l="Onde">Insights de cada post</td><td data-l="Por que importa">Indicam conteúdo útil; o algoritmo distribui mais</td></tr>
+  <tr><td data-l="O que olhar">Respostas a enquetes e caixinhas</td><td data-l="Onde">Stories</td><td data-l="Por que importa">Cada resposta é uma conversa aberta no direct</td></tr>
+  <tr><td data-l="O que olhar">Visitas em dmta.com.br vindas do Instagram</td><td data-l="Onde">Google Analytics do site</td><td data-l="Por que importa">Usar ?utm_source=instagram no link da bio</td></tr>
+ </tbody></table></div>
+ <h3 style="margin-top:26px">Produção por semana, em cerca de 3 horas</h3>
+ <ul class="ck">
+  <li>Segunda de manhã: montar as 3 artes da semana no Canva com um modelo por pilar.</li>
+  <li>Gravar os reels de tela do celular de uma vez (Marquei, Links na Bio, Emprega Paulínia, MyChurch).</li>
+  <li>Agendar os posts no Meta Business Suite; stories ficam para o dia, porque precisam parecer ao vivo.</li>
+  <li>Responder direct e comentários no mesmo dia, sempre terminando com o link do WhatsApp.</li>
+ </ul>
+</div></section>
+
+<footer class="band"><div class="in">
+ <p><b>DMTA · Dmta Soluções em Tecnologia LTDA</b> · Paulínia, SP · <a href="https://dmta.com.br">dmta.com.br</a> · contato@dmta.dev.br · (19) 98262-4408</p>
+ <p class="note" style="color:#b5c0b3">Plano montado a partir do conteúdo do site. Não há números de resultado nem depoimentos de clientes nas peças; quando existirem, entram como post de pilar Projetos.</p>
+</div></footer>
+
+<script>
+{
+const P={sv:["Serviços","c-sv","t-sv","Mostra o que a DMTA faz, com o problema que cada serviço resolve."],ed:["Educativo","c-ed","t-ed","Dica útil para dono de empresa. Gera salvamento e compartilhamento."],pj:["Projetos","c-pj","t-pj","Os produtos da DMTA funcionando. Prova de que o trabalho existe."],bs:["Bastidores","c-bs","t-bs","Como o trabalho acontece. Gera confiança antes da primeira conversa."],ct:["Convite","c-ct","t-ct","Chamada direta para o WhatsApp. Fecha cada mês."]};
+const W="\n\nChama no WhatsApp: link na bio.";
+const posts=[
+{d:"Seg 11/01",f:"Carrossel 6",p:"sv",h:"Sites e sistemas feitos para a rotina da sua empresa",k:"Apresentação",s:["Capa: Sites e sistemas feitos para a rotina da sua empresa.","Somos a DMTA, desenvolvimento web em Paulínia, SP.","O que fazemos: sites institucionais, landing pages, e-commerce, sistemas web, sustentação e integrações.","Como trabalhamos: entender, definir, construir, entregar.","Projetos nossos no ar: Marquei, Links na Bio, MyChurch e Emprega Paulínia.","Seu próximo projeto começa numa conversa. WhatsApp na bio."],c:"Prazer, DMTA 👋\nFazemos sites e sistemas web para empresas de Paulínia e região, do site institucional ao sistema sob medida.\nVocê fala direto com quem desenvolve, do planejamento à entrega."+W,t:"#paulinia #desenvolvimentoweb #sistemasweb #regiaodecampinas"},
+{d:"Qua 13/01",f:"Carrossel 7",p:"ed",h:"5 sinais de que sua empresa já precisa de um sistema",k:"Educativo",s:["Capa: 5 sinais de que sua empresa já precisa de um sistema.","1. A mesma informação é digitada em dois lugares.","2. Só uma pessoa sabe onde está cada planilha.","3. Pedidos e horários se perdem no meio das conversas.","4. Fechar o mês leva dias.","5. Você não sabe quanto vendeu hoje sem perguntar.","Sistema web é ferramenta sob medida para o processo que hoje vive em planilha e mensagem."],c:"Se marcou 2 ou mais, vale conversar.\nUm sistema web não precisa ser grande nem caro: começa pelo processo que mais toma tempo da equipe.\nSalva este post para mostrar para o seu sócio."+W,t:"#gestaoempresarial #sistemasweb #pequenasempresas #paulinia"},
+{d:"Sex 15/01",f:"Reels 20s",p:"pj",h:"A agenda do salão que a cliente marca pelo celular",k:"Projeto · Marquei",s:["Gravação de tela: cliente abre a página de agendamento.","Escolhe serviço, profissional e horário.","Corte para a agenda da equipe recebendo o horário.","Tela de caixa e comissões.","Texto final: Marquei, feito pela DMTA. usemarquei.com.br"],c:"Marquei é a agenda online que a DMTA criou para salões, esmalterias e clínicas de estética.\nA cliente marca pelo celular; a equipe acompanha agenda, recebimentos e comissões num lugar só.\nConheça em usemarquei.com.br"+W,t:"#salaodebeleza #agendaonline #esmalteria #esteticapaulinia"},
+{d:"Seg 18/01",f:"Carrossel 6",p:"ed",h:"Site institucional ou landing page?",k:"Educativo",s:["Capa: Site institucional ou landing page? Qual você precisa.","Site institucional apresenta a empresa inteira: quem é, o que faz, onde está.","Landing page tem uma oferta e uma ação: orçamento, contato ou inscrição.","Use site quando o cliente pesquisa antes de comprar.","Use landing page para campanha, anúncio ou lançamento.","Muitas empresas precisam das duas. A gente ajuda a decidir."],c:"Uma dúvida que aparece em quase toda conversa.\nResumo: site apresenta, landing page converte uma oferta específica.\nFicou em dúvida no seu caso? Manda no direct."+W,t:"#landingpage #sitesprofissionais #marketingdigital #paulinia"},
+{d:"Qua 20/01",f:"Carrossel 5",p:"pj",h:"Vagas de Paulínia num lugar só",k:"Projeto · Emprega Paulínia",s:["Capa: Vagas de Paulínia num lugar só.","Emprega Paulínia reúne as oportunidades da cidade e região.","Busca de vagas, cadastro e conteúdo de carreira.","Aproxima candidatos e empresas daqui.","empregapaulinia.com.br, um projeto DMTA."],c:"Emprega Paulínia é um portal de empregos dedicado à nossa cidade e região, feito pela DMTA.\nSua empresa está contratando? Divulgue lá. Conhece alguém procurando vaga? Compartilha.\nempregapaulinia.com.br",t:"#paulinia #vagaspaulinia #empregos #regiaodecampinas"},
+{d:"Sex 22/01",f:"Reels 30s",p:"bs",h:"Do primeiro papo ao site no ar",k:"Bastidores",s:["Entender: conversa sobre a empresa e o que precisa ser resolvido.","Definir: funcionalidades, etapas e escopo da proposta.","Construir: você acompanha prévias e valida decisões.","Entregar: publicamos, orientamos o uso e combinamos a evolução."],c:"Como é trabalhar com a DMTA, em 4 etapas.\nO que muda: você vê prévias durante o desenvolvimento e decide junto, sem surpresa na entrega."+W,t:"#bastidores #desenvolvimentoweb #processo #paulinia"},
+{d:"Seg 25/01",f:"Carrossel 7",p:"ed",h:"O que todo site precisa ter para gerar contato",k:"Checklist",s:["Capa: O que todo site precisa ter para gerar contato.","WhatsApp visível em todas as telas.","Funciona bem no celular, que é onde o cliente está.","Diz em uma frase o que a empresa faz.","Mostra serviços com preço ou caminho para orçamento.","Endereço, horário e mapa.","Carrega rápido. Cada segundo perde visitante."],c:"Use como checklist no seu site hoje.\nSe faltou algum item, a gente revisa com você.\nSalva para não esquecer."+W,t:"#sitesprofissionais #dicasdemarketing #pequenasempresas #paulinia"},
+{d:"Qua 27/01",f:"Reels 20s",p:"pj",h:"Todos os seus links numa página com a sua cara",k:"Projeto · Links na Bio",s:["Gravação de tela do editor visual montando uma página.","Fotos, vídeos, contatos e links num lugar só.","Painel de visitas e cliques.","Domínio próprio.","linksnabio.app.br, feito pela DMTA."],c:"Links na Bio é a plataforma da DMTA para negócios, criadores e comunidades reunirem links, fotos, vídeos e contatos numa página.\nCom editor visual e acompanhamento de visitas e cliques.\nlinksnabio.app.br",t:"#linknabio #empreendedorismo #instagramparanegocios"},
+{d:"Sex 29/01",f:"Post único",p:"sv",h:"Seu sistema parou e ninguém sabe mexer?",k:"Sustentação",s:["Arte única: Seu sistema parou e ninguém sabe mexer?","Linha de apoio: manutenção, correções, evolução e integração entre as ferramentas que você já usa."],c:"Nem todo projeto começa do zero.\nA DMTA assume a manutenção de sistemas existentes: correções, melhorias e conexão com as ferramentas que a empresa já usa."+W,t:"#manutencaodesistemas #integracoes #ti #paulinia"},
+{d:"Seg 01/02",f:"Carrossel 6",p:"sv",h:"4 erros que fazem o cliente desistir da compra",k:"E-commerce",s:["Capa: 4 erros que fazem o cliente desistir da compra online.","1. Cadastro obrigatório antes de comprar.","2. Frete que só aparece no fim.","3. Catálogo sem filtro nem busca.","4. Página lenta no celular.","Loja virtual da DMTA: catálogo organizado e um caminho de compra sem desvios."],c:"Vender online é tirar obstáculo do caminho do cliente.\nQuer que a gente olhe a sua loja? Manda o link no direct."+W,t:"#ecommerce #lojavirtual #vendasonline #paulinia"},
+{d:"Qua 03/02",f:"Carrossel 5",p:"pj",h:"A página da sua igreja, pronta para o domingo",k:"Projeto · MyChurch",s:["Capa: A página da sua igreja, pronta para o domingo.","Programação de cultos sempre atualizada.","Mensagens e canais de contato num lugar só.","Editor de páginas e estatísticas de visitas.","mychurch.com.br, um projeto DMTA."],c:"MyChurch é a presença digital que a DMTA criou para igrejas e comunidades.\nProgramação, mensagens e contato numa página personalizável.\nmychurch.com.br",t:"#igreja #comunidade #ministerio #presencadigital"},
+{d:"Sex 05/02",f:"Carrossel 4",p:"ct",h:"Seu próximo projeto começa com 3 perguntas",k:"Convite",s:["Capa: Seu próximo projeto começa com 3 perguntas.","O que hoje toma mais tempo da sua equipe?","Onde seu cliente desiste de falar com você?","O que você faria se tivesse essa hora de volta?","Traga as respostas. A conversa é no WhatsApp."],c:"Não precisa chegar com escopo pronto.\nResponde essas 3 perguntas e manda pra gente: a primeira conversa é para entender o seu caso."+W,t:"#paulinia #desenvolvimentoweb #sistemasweb #empreendedorismo"}
+];
+const cover=(x)=>`<div class="cv ${P[x.p][1]}"><div class="k">${x.k}</div><div class="h">${x.h}</div><div class="m"><span><i></i>DMTA</span><span>${x.f.startsWith("Reels")?"▶ reels":x.f.startsWith("Carrossel")?"1/"+x.f.split(" ")[1]:"dmta.com.br"}</span></div></div>`;
+document.getElementById("grid").innerHTML=[...posts].reverse().map(cover).join("");
+document.getElementById("pilares").innerHTML=Object.entries(P).map(([k,v])=>`<div class="card"><span class="tag ${v[2]}">${v[0]}</span><h3>${posts.filter(x=>x.p==k).length} post${posts.filter(x=>x.p==k).length>1?"s":""}</h3><p>${v[3]}</p></div>`).join("");
+const sd={Seg:"Bastidor da semana + enquete",Qua:"Repost do post + caixinha",Sex:"Convite com link do WhatsApp"};
+document.querySelector("#cal tbody").innerHTML=posts.map(x=>`<tr><td class="d" data-l="Data">${x.d}</td><td data-l="Formato">${x.f}</td><td data-l="Pilar"><span class="tag ${P[x.p][2]}" style="margin:0">${P[x.p][0]}</span></td><td data-l="Post">${x.h}</td><td data-l="Stories do dia">${sd[x.d.slice(0,3)]}</td></tr>`).join("");
+document.getElementById("lista").innerHTML=posts.map((x,i)=>`<article class="post"><div>${cover(x)}</div><div><div class="meta"><span class="tag ${P[x.p][2]}">${P[x.p][0]}</span><span>Post ${i+1} · ${x.d} · ${x.f}</span></div><h3>${x.h}</h3><ol class="sl">${x.s.map(s=>`<li>${s}</li>`).join("")}</ol><div class="cap" id="cap${i}">${x.c}<span class="hs">${x.t}</span></div><button data-i="${i}">Copiar legenda</button></div></article>`).join("");
+document.getElementById("lista").addEventListener("click",async e=>{const b=e.target.closest("button");if(!b)return;const x=posts[b.dataset.i];try{await navigator.clipboard.writeText(x.c+"\n\n"+x.t);b.textContent="Legenda copiada"}catch(_){b.textContent="Selecione o texto acima e copie"}setTimeout(()=>b.textContent="Copiar legenda",2200)});
+const week=[["Segunda","Bastidor","Print ou vídeo curto do que está em produção, sem dados do cliente, e enquete."],["Terça","Pergunta","Caixinha: “Pergunte qualquer coisa sobre site ou sistema”. Responder na quinta."],["Quarta","Post do dia","Repost do post do feed com “toque para ver” e uma caixinha ligada ao tema."],["Quinta","Respostas","2 ou 3 respostas da caixinha de terça, uma por tela, com dica prática."],["Sexta","Convite","Resumo da semana e figurinha de link para o WhatsApp."]];
+document.getElementById("semana").innerHTML=week.map(w=>`<div class="day"><span>${w[0]}</span><b>${w[1]}</b><span>${w[2]}</span></div>`).join("");
+const seqs=[
+{t:"Apresentação",u:"Publicar no dia 11/01 e fixar no destaque Sobre.",bg:["#222b25","#bcdd70"],f:[["Oi! Somos a DMTA 👋",""],["Fazemos sites e sistemas web para empresas","Paulínia e região"],["Do site institucional ao sistema sob medida",""],["Você fala direto com quem desenvolve","Qual é o seu caso?|Preciso de site|Preciso de sistema"]]},
+{t:"Enquete: como seus clientes marcam horário?",u:"Semana 1, na quinta, preparando o reels do Marquei.",bg:["#e8ede2","#222b25"],f:[["Como suas clientes marcam horário hoje?","Enquete|WhatsApp|Ligação"],["Quantas mensagens por dia só para marcar?","Controle deslizante|😩"],["E se ela marcasse sozinha pelo celular?",""],["Isso é o Marquei","Link|usemarquei.com.br"]]},
+{t:"Antes e depois de um processo",u:"Semana 2, quarta. Mostra o pilar sistemas sem expor cliente.",bg:["#bcdd70","#222b25"],f:[["Antes: 3 planilhas, 2 grupos de WhatsApp e um caderno",""],["Ninguém sabia o que estava pendente",""],["Depois: uma tela com tudo que está em aberto",""],["Seu processo também vive em planilha?","Enquete|Sim, total|Só um pouco"]]},
+{t:"Caixinha de perguntas",u:"Toda terça; respostas na quinta.",bg:["#ffffff","#222b25"],f:[["Pergunte qualquer coisa sobre site ou sistema","Caixinha|Escreva aqui…"],["“Quanto custa um site?”","Resposta: depende do que ele precisa fazer. Explicamos as faixas no direct."],["“Dá para integrar com o que eu já uso?”","Na maioria dos casos, sim."],["Mais dúvidas? Chama no WhatsApp","Link|WhatsApp DMTA"]]},
+{t:"Convite de sexta",u:"Toda sexta, fechando a semana.",bg:["#a9cc55","#222b25"],f:[["Essa semana no perfil:",""],["Post 1 · Post 2 · Post 3","Toque para ver"],["Tem um projeto parado esperando?",""],["A conversa começa aqui","Link|Falar no WhatsApp"]]}
+];
+document.getElementById("seqs").innerHTML=seqs.map(s=>`<div class="seq"><h3>${s.t}</h3><p class="note">${s.u}</p><div class="frames">${s.f.map((fr,j)=>{const sk=fr[1]?fr[1].split("|"):null;let st="";if(sk){st=sk.length>1?`<div class="sk">${sk[0]}${sk.slice(1).map(o=>`<b>${o}</b>`).join("")}</div>`:`<div class="sk" style="text-align:left">${sk[0]}</div>`}return `<div class="st" style="background:${s.bg[0]};color:${s.bg[1]}"><div class="bar">${s.f.map((_,k)=>`<i class="${k<=j?"on":""}"></i>`).join("")}</div><div class="x">${fr[0]}</div>${st}</div>`}).join("")}</div></div>`).join("");
+const dest=[["Sobre","Sequência de apresentação","11/01"],["Serviços","Repost dos posts de serviços e e-commerce","Pilar Serviços"],["Projetos","Reels do Marquei, Links na Bio, Emprega Paulínia e MyChurch","Pilar Projetos"],["Processo","As 4 etapas e o antes e depois","Pilar Bastidores"],["Contato","WhatsApp, e-mail, cidade e respostas da caixinha","Toda sexta"]];
+document.querySelector("#dest tbody").innerHTML=dest.map(d=>`<tr><td data-l="Destaque"><b>${d[0]}</b></td><td data-l="O que guardar">${d[1]}</td><td data-l="Vem de">${d[2]}</td></tr>`).join("");
+}
+</script>
+</body>
+</html>
