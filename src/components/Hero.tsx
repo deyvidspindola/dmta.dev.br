@@ -95,28 +95,60 @@ function Devices() {
           className="block w-full"
         />
       </div>
-      {/* Celular: corpo, botões laterais, tela com a ilha no topo. */}
-      <div className="absolute bottom-[6%] left-0 z-10 w-[29%]">
-        <span className="absolute -left-[2.5%] top-[17%] h-[7%] w-[2.5%] rounded-l-sm bg-ink" />
-        <span className="absolute -left-[2.5%] top-[27%] h-[11%] w-[2.5%] rounded-l-sm bg-ink" />
-        <span className="absolute -right-[2.5%] top-[22%] h-[14%] w-[2.5%] rounded-r-sm bg-ink" />
-        <div className="relative rounded-[clamp(18px,2.6vw,34px)] bg-ink p-[4%] shadow-[0_30px_60px_-30px_rgba(34,43,37,0.6),inset_0_0_0_1.5px_rgba(255,255,255,0.08)]">
-          <div className="relative overflow-hidden rounded-[clamp(13px,2vw,27px)] bg-[#25123f] pt-[9%]">
-            <span className="absolute left-1/2 top-[1.6%] h-[3.4%] w-[34%] -translate-x-1/2 rounded-full bg-ink" />
-            <img
-              src="/images/projetos/marquei-celular-390.webp"
-              width={390}
-              height={760}
-              alt=""
-              className="block aspect-[390/700] h-auto w-full object-cover object-top"
-            />
-          </div>
-        </div>
-      </div>
+      <Phone />
       <span className="absolute left-[19%] top-[8%] z-20 flex items-center gap-2 rounded-full border-[1.5px] border-ink bg-white px-3 py-1.5 text-xs font-semibold md:px-4 md:py-2 md:text-[13px]">
         <i className="size-2 rounded-full bg-[#25D366]" />
         Nova conversa no WhatsApp
       </span>
+    </div>
+  );
+}
+
+/**
+ * Celular com a página do Marquei. Medidas em cqw (largura do próprio aparelho),
+ * para manter a proporção de 19,5:9 em qualquer tamanho de tela.
+ */
+function Phone() {
+  return (
+    <div className="@container absolute bottom-[3%] left-0 z-10 w-[28%]">
+      {/* Botões laterais: silencioso e volume à esquerda, ligar à direita. */}
+      <span className="absolute -left-[1.2cqw] top-[30cqw] h-[9cqw] w-[1.6cqw] rounded-l-[1cqw] bg-[#2c362f]" />
+      <span className="absolute -left-[1.2cqw] top-[46cqw] h-[17cqw] w-[1.6cqw] rounded-l-[1cqw] bg-[#2c362f]" />
+      <span className="absolute -left-[1.2cqw] top-[67cqw] h-[17cqw] w-[1.6cqw] rounded-l-[1cqw] bg-[#2c362f]" />
+      <span className="absolute -right-[1.2cqw] top-[52cqw] h-[26cqw] w-[1.6cqw] rounded-r-[1cqw] bg-[#2c362f]" />
+
+      <div className="relative rounded-[16cqw] bg-ink p-[3.2cqw] shadow-[0_40px_70px_-30px_rgba(34,43,37,0.7),inset_0_0_0_0.8cqw_#3a453d]">
+        <div className="relative overflow-hidden rounded-[13cqw] bg-[#25123f]">
+          {/* Barra de status com a ilha da câmera. */}
+          <div className="relative flex h-[11.5cqw] items-center justify-between px-[8cqw] text-[3.4cqw] font-semibold text-white">
+            <span>9:41</span>
+            <span className="absolute left-1/2 top-[2.4cqw] h-[7.6cqw] w-[27cqw] -translate-x-1/2 rounded-full bg-black" />
+            <span className="flex items-center gap-[1.4cqw]">
+              <svg viewBox="0 0 18 12" className="h-[2.8cqw] w-auto fill-white">
+                <rect x="0" y="8" width="3" height="4" rx="0.8" />
+                <rect x="5" y="5.5" width="3" height="6.5" rx="0.8" />
+                <rect x="10" y="3" width="3" height="9" rx="0.8" />
+                <rect x="15" y="0" width="3" height="12" rx="0.8" />
+              </svg>
+              <svg viewBox="0 0 16 12" className="h-[2.8cqw] w-auto fill-white">
+                <path d="M8 2.2c2.3 0 4.4.9 6 2.4l1.3-1.4A10.6 10.6 0 0 0 8 .2 10.6 10.6 0 0 0 .7 3.2L2 4.6a8.6 8.6 0 0 1 6-2.4Zm0 3.9c1.3 0 2.5.5 3.4 1.3l1.3-1.4A6.8 6.8 0 0 0 8 4.1a6.8 6.8 0 0 0-4.7 1.9l1.3 1.4C5.5 6.6 6.7 6.1 8 6.1Zm0 3.8a1.1 1.1 0 0 0-.9.4L8 11.8l.9-1.5a1.1 1.1 0 0 0-.9-.4Z" />
+              </svg>
+              <span className="relative flex h-[3cqw] w-[6.2cqw] items-center rounded-[0.9cqw] border-[0.3cqw] border-white/50 p-[0.35cqw]">
+                <span className="h-full w-[75%] rounded-[0.4cqw] bg-white" />
+              </span>
+            </span>
+          </div>
+          <img
+            src="/images/projetos/marquei-celular.webp"
+            width={780}
+            height={1596}
+            alt=""
+            className="block h-auto w-full"
+          />
+          {/* Indicador de início. */}
+          <span className="absolute bottom-[2.2cqw] left-1/2 h-[1.3cqw] w-[36cqw] -translate-x-1/2 rounded-full bg-white/80" />
+        </div>
+      </div>
     </div>
   );
 }
