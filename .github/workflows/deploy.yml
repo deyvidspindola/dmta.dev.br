@@ -33,9 +33,8 @@ jobs:
           retention-days: 7
   deploy:
     needs: build
-    if: github.ref == 'refs/heads/main' && vars.DEPLOY_ENABLED == 'true'
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    environment: production
     steps:
       - uses: actions/download-artifact@v4
         with:
@@ -66,7 +65,7 @@ jobs:
             out/ "$DEPLOY_USER@$DEPLOY_HOST:/home1/deyvid87/dmta.dev.br/"
       - name: Smoke test
         env:
-          DEPLOY_URL: ${{ vars.DEPLOY_URL }}
+          DEPLOY_URL: https://dmta.com.br
         run: |
           [[ "$DEPLOY_URL" =~ ^https://[a-zA-Z0-9.-]+$ ]]
           check() {

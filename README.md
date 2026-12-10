@@ -20,10 +20,10 @@ O desenvolvimento abre em http://localhost:3000. O build gera `out/`; o preview 
 
 ## Publicação
 
-Push em `main` e execução manual acionam o GitHub Actions: Node 22 instala dependências, executa lint/build e guarda `out/` como artifact. Quando habilitado, o job de deploy baixa esse artifact e usa rsync/SSH para publicar em `/home1/deyvid87/dmta.dev.br`, seguido de testes HTTP. O clone antigo não participa mais do deploy.
+Push em `main` e execução manual acionam o GitHub Actions: Node 22 instala dependências, executa lint/build e guarda `out/` como artifact. O job de deploy baixa esse artifact e usa rsync/SSH para publicar em `/home1/deyvid87/dmta.dev.br`, seguido de testes HTTP. O clone antigo não participa mais do deploy.
 
-Siga [docs/deploy.md](docs/deploy.md) para configurar chave, secrets, domínio, backup e autorização da primeira publicação. O deploy começa desabilitado (`DEPLOY_ENABLED` ausente). Não habilite antes de confirmar o backup e a exclusão dos arquivos antigos.
+Siga [docs/deploy.md](docs/deploy.md) para configurar a chave e os cinco secrets SSH. Cada push em `main` publica automaticamente; não é necessária variável de ativação. Por decisão do proprietário, a publicação será feita sem backup do servidor. A branch `old` preserva o código Laravel anterior.
 
-A URL oficial preservada é `https://dmta.com.br`. Os domínios `dmta.dev.br` e `dmta.com.br` apontam para a mesma pasta pública, conforme confirmado pelo proprietário. Configure `DEPLOY_URL=https://dmta.com.br` para os testes. O formulário prepara uma mensagem no WhatsApp; não existe backend de e-mail. [O integrador anterior](docs/integrador-email.md) é documentação histórica.
+A URL oficial preservada é `https://dmta.com.br`. Os domínios `dmta.dev.br` e `dmta.com.br` apontam para a mesma pasta pública, conforme confirmado pelo proprietário. O workflow usa `https://dmta.com.br` nos testes. O formulário prepara uma mensagem no WhatsApp; não existe backend de e-mail. [O integrador anterior](docs/integrador-email.md) é documentação histórica.
 
 A biblioteca pública e seu exportador estão documentados em [docs/padroes-para-ia.md](docs/padroes-para-ia.md).
