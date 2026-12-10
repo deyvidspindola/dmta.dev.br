@@ -22,9 +22,7 @@ export function Hero() {
             <span key={i}>
               <span
                 className={`intro-line inline-block ${
-                  i === highlight
-                    ? "bg-[linear-gradient(transparent_70%,var(--color-lime)_70%,var(--color-lime)_94%,transparent_94%)]"
-                    : ""
+                  i === highlight ? "mark-draw" : ""
                 }`}
                 style={{ "--i": i } as React.CSSProperties}
               >
@@ -75,7 +73,7 @@ function Devices() {
       aria-hidden="true"
       className="intro-frame pointer-events-none relative mx-auto mt-10 aspect-[620/520] w-full max-w-[620px] md:mt-14 lg:absolute lg:bottom-0 lg:right-14 lg:mt-0 lg:w-[min(43vw,620px)]"
     >
-      <div className="absolute bottom-0 right-0 w-[87%] overflow-hidden rounded-t-[14px] border border-line bg-white shadow-[0_40px_80px_-40px_rgba(34,43,37,0.55)]">
+      <div className="parallax-soft absolute bottom-0 right-0 w-[87%] overflow-hidden rounded-t-[14px] border border-line bg-white shadow-[0_40px_80px_-40px_rgba(34,43,37,0.55)]">
         <div className="flex h-[34px] items-center gap-[7px] border-b border-line px-3.5">
           <i className="size-[9px] rounded-full bg-line" />
           <i className="size-[9px] rounded-full bg-line" />
@@ -96,8 +94,8 @@ function Devices() {
         />
       </div>
       <Phone />
-      <span className="absolute left-[19%] top-[8%] z-20 flex items-center gap-2 rounded-full border-[1.5px] border-ink bg-white px-3 py-1.5 text-xs font-semibold md:px-4 md:py-2 md:text-[13px]">
-        <i className="size-2 rounded-full bg-[#25D366]" />
+      <span className="intro-tag absolute left-[19%] top-[8%] z-20 flex items-center gap-2 rounded-full border-[1.5px] border-ink bg-white px-3 py-1.5 text-xs font-semibold md:px-4 md:py-2 md:text-[13px]">
+        <i className="ping-dot size-2 rounded-full bg-[#25D366]" />
         Nova conversa no WhatsApp
       </span>
     </div>
@@ -110,7 +108,7 @@ function Devices() {
  */
 function Phone() {
   return (
-    <div className="@container absolute bottom-[3%] left-0 z-10 w-[28%]">
+    <div className="intro-phone @container absolute bottom-[3%] left-0 z-10 w-[28%]">
       {/* Botões laterais: silencioso e volume à esquerda, ligar à direita. */}
       <span className="absolute -left-[1.2cqw] top-[30cqw] h-[9cqw] w-[1.6cqw] rounded-l-[1cqw] bg-[#2c362f]" />
       <span className="absolute -left-[1.2cqw] top-[46cqw] h-[17cqw] w-[1.6cqw] rounded-l-[1cqw] bg-[#2c362f]" />

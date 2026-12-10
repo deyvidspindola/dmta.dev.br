@@ -51,7 +51,7 @@ export function Offers() {
 
       <ol className="mt-10 grid gap-8 md:mt-16 md:grid-cols-3 md:gap-12">
         {gains.map((g, i) => (
-          <li key={g.title} data-reveal className="border-t-[1.5px] border-ink pt-5">
+          <li key={g.title} data-reveal style={{ "--d": i } as React.CSSProperties} className="border-t-[1.5px] border-ink pt-5">
             <span className="text-sm font-medium text-ink-soft">{n(i)}</span>
             <h3 className="mt-3 text-[25px] font-bold leading-[1.05] tracking-[-0.03em] md:text-[30px]">
               {g.title}
@@ -67,7 +67,8 @@ export function Offers() {
           <li
             key={o.id}
             data-reveal
-            className={`grid grid-cols-[2.5rem_1fr] items-center gap-x-4 gap-y-3 py-6 md:grid-cols-[3.75rem_1.1fr_1.4fr_auto] md:gap-8 md:py-7 ${
+            style={{ "--d": i } as React.CSSProperties}
+            className={`group grid grid-cols-[2.5rem_1fr] items-center gap-x-4 gap-y-3 py-6 md:grid-cols-[3.75rem_1.1fr_1.4fr_auto] md:gap-8 md:py-7 ${
               i === 0
                 ? "-mx-3 rounded-2xl bg-lime px-3 md:-mx-6 md:px-6"
                 : "border-b border-line"
@@ -90,7 +91,10 @@ export function Offers() {
                 i === 0 ? "bg-ink text-white hover:bg-[#2f3a33]" : "hover:bg-ink hover:text-white"
               }`}
             >
-              {o.cta} <span aria-hidden="true">→</span>
+              {o.cta}{" "}
+              <span aria-hidden="true" className="transition-transform duration-300 ease-out group-hover:translate-x-1.5">
+                →
+              </span>
               <span className="sr-only">: {o.title} (abre o WhatsApp)</span>
             </a>
           </li>
@@ -119,8 +123,8 @@ export function Works() {
         </div>
 
         <ul className="mt-10 grid gap-8 sm:grid-cols-2 md:mt-11 lg:grid-cols-4 lg:gap-5">
-          {projects.map((p) => (
-            <li key={p.slug} data-reveal>
+          {projects.map((p, i) => (
+            <li key={p.slug} data-reveal style={{ "--d": i } as React.CSSProperties}>
               <a href={p.url} target="_blank" rel="noopener noreferrer" className="group block">
                 <span className="block overflow-hidden rounded-xl border border-line bg-white">
                   <img
@@ -147,7 +151,7 @@ export function Works() {
         </h2>
         <ol className="mt-5 grid gap-7 sm:grid-cols-2 lg:grid-cols-4">
           {steps.map((s, i) => (
-            <li key={s.title} data-reveal className="border-t-[1.5px] border-ink pt-4">
+            <li key={s.title} data-reveal style={{ "--d": i } as React.CSSProperties} className="border-t-[1.5px] border-ink pt-4">
               <span className="text-sm font-medium text-ink-soft">{n(i)}</span>
               <h3 className="mt-2.5 text-[24px] font-bold tracking-[-0.025em] md:text-[26px]">{s.title}</h3>
               <p className="mt-2 text-[16px] leading-relaxed text-ink-soft">{s.text}</p>
@@ -247,7 +251,9 @@ export function Contact() {
             </div>
           </dl>
         </div>
-        <LeadForm />
+        <div data-reveal style={{ "--d": 2 } as React.CSSProperties} className="self-start">
+          <LeadForm />
+        </div>
       </div>
     </section>
   );

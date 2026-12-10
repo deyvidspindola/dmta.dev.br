@@ -91,9 +91,111 @@ body {
   transform: scaleX(1);
 }
 
+/* ---------- Movimento da primeira tela ---------- */
+
+/* Destaque verde-limão desenhado da esquerda para a direita depois que o título entra. */
+.mark-draw {
+  background: linear-gradient(var(--color-lime), var(--color-lime)) no-repeat 0 88% / 0% 24%;
+  animation: rise-title 700ms var(--ease-out-soft) both, mark-draw 900ms var(--ease-out-soft) 650ms forwards;
+  animation-delay: calc(var(--i, 0) * 55ms), 1000ms;
+}
+@keyframes mark-draw {
+  to { background-size: 100% 24%; }
+}
+
+/* Celular e selo entram depois do notebook e depois flutuam devagar.
+   A flutuação usa a propriedade translate, que soma com o transform da entrada. */
+@keyframes phone-in {
+  from { opacity: 0; transform: translateY(56px) rotate(-3deg); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes pop-in {
+  from { opacity: 0; transform: translateY(10px) scale(0.92); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes float-soft {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -9px; }
+}
+.intro-phone {
+  animation:
+    phone-in 1000ms var(--ease-out-soft) 620ms both,
+    float-soft 7s ease-in-out 1.8s infinite;
+}
+.intro-tag {
+  animation:
+    pop-in 600ms var(--ease-out-soft) 1150ms both,
+    float-soft 6s ease-in-out 2.6s infinite reverse;
+}
+
+/* Ponto do WhatsApp: um anel que se expande, como notificação chegando. */
+.ping-dot {
+  position: relative;
+}
+.ping-dot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background: currentColor;
+  color: #25d366;
+  animation: ping-soft 2.4s cubic-bezier(0, 0, 0.2, 1) 1.8s infinite;
+}
+@keyframes ping-soft {
+  0% { transform: scale(1); opacity: 0.55; }
+  70%, 100% { transform: scale(2.6); opacity: 0; }
+}
+
+/* Profundidade ao rolar: o notebook sobe um pouco mais devagar que a página (onde houver suporte). */
+@supports (animation-timeline: scroll()) {
+  .parallax-soft {
+    animation: drift linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0 720px;
+  }
+  @keyframes drift {
+    to { translate: 0 -36px; }
+  }
+}
+
+/* ---------- Seções ---------- */
+
+/* Títulos grandes entram como uma cortina subindo.
+   O recorte só existe durante a animação: um título recortado não seria detectado ao entrar na tela. */
+.js h2[data-reveal] {
+  transition: opacity 200ms linear, transform 950ms var(--ease-out-soft);
+}
+.js h2[data-reveal].is-in {
+  animation: curtain 950ms var(--ease-out-soft) both;
+}
+@keyframes curtain {
+  from { clip-path: inset(0 0 100% 0); }
+  to { clip-path: inset(-0.2em -0.2em -0.35em -0.2em); }
+}
+
+/* Dúvidas abrem e fecham deslizando (navegadores com interpolate-size). */
+:root {
+  interpolate-size: allow-keywords;
+}
+details::details-content {
+  height: 0;
+  overflow: clip;
+  opacity: 0;
+  transition:
+    height 420ms var(--ease-out-soft),
+    opacity 320ms ease,
+    content-visibility 420ms allow-discrete;
+}
+details[open]::details-content {
+  height: auto;
+  opacity: 1;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .intro-line, .intro-fade, .intro-frame, .notice-in { animation: none; }
+  .intro-line, .intro-fade, .intro-frame, .notice-in, .intro-phone, .intro-tag, .parallax-soft, .ping-dot::after { animation: none; }
+  .mark-draw { animation: none; background-size: 100% 24%; }
+  .js h2[data-reveal].is-in { animation: none; }
   .js [data-reveal], .js [data-draw] { opacity: 1; transform: none; transition: none; }
   *, *::before, *::after { transition-duration: 0.01ms !important; }
 }
