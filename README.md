@@ -24,6 +24,6 @@ Push em `main` e execução manual acionam o GitHub Actions: Node 22 instala dep
 
 Siga [docs/deploy.md](docs/deploy.md) para configurar chave, secrets, domínio, backup e autorização da primeira publicação. O deploy começa desabilitado (`DEPLOY_ENABLED` ausente). Não habilite antes de confirmar o backup e a exclusão dos arquivos antigos.
 
-A URL oficial preservada é `https://dmta.com.br`. Confirme no cPanel qual domínio aponta para a pasta pública antes de configurar os testes. O formulário prepara uma mensagem no WhatsApp; não existe backend de e-mail. [O integrador anterior](docs/integrador-email.md) é documentação histórica.
+A URL oficial preservada é `https://dmta.com.br`. Os domínios `dmta.dev.br` e `dmta.com.br` apontam para a mesma pasta pública, conforme confirmado pelo proprietário. Configure `DEPLOY_URL=https://dmta.com.br` para os testes. O formulário prepara uma mensagem no WhatsApp; não existe backend de e-mail. [O integrador anterior](docs/integrador-email.md) é documentação histórica.
 
 A biblioteca pública e seu exportador estão documentados em [docs/padroes-para-ia.md](docs/padroes-para-ia.md).

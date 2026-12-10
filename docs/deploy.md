@@ -2,7 +2,7 @@
 
 ## 1. Conferir destino e preservar o site atual
 
-O destino fixo é `/home1/deyvid87/dmta.dev.br`, usuário `deyvid87`. O nome dessa pasta e do repositório não comprova qual domínio está vinculado. No cPanel, abra **Domínios** e confira a raiz de documento de `dmta.com.br` e `dmta.dev.br`, incluindo aliases e redirecionamentos. A URL oficial no código continua `https://dmta.com.br`; não foi alterada. Defina o domínio HTTPS que atende diretamente essa pasta para o smoke test. Se houver redirecionamento de domínio, use o destino final para a home responder 200.
+O destino fixo é `/home1/deyvid87/dmta.dev.br`, usuário `deyvid87`. Conforme confirmado pelo proprietário, `dmta.dev.br` funciona e `dmta.com.br` aponta para essa mesma pasta. Uma publicação nesse destino atualiza o site servido pelos dois domínios. A URL oficial no código permanece `https://dmta.com.br`; use esse endereço no smoke test (`DEPLOY_URL`).
 
 Não houve acesso ao servidor nesta migração. Antes de habilitar deploy, confira pelo Gerenciador de Arquivos (habilite mostrar arquivos ocultos) todo o conteúdo da pasta pública. O workflow preserva `.well-known/`, `cgi-bin/`, `error_log` e `.user.ini`. Identifique outros arquivos gerenciados pela hospedagem ou de outros sistemas e acrescente exclusões ao rsync antes de continuar. Não use `--delete-excluded`.
 
@@ -49,14 +49,14 @@ No repositório, abra **Settings > Secrets and variables > Actions > Secrets > N
 | `DEPLOY_SSH_KEY` | Conteúdo completo da chave privada, incluindo BEGIN/END e quebras de linha |
 | `DEPLOY_KNOWN_HOSTS` | Conteúdo completo do arquivo `dmta_known_hosts`, após validar as impressões digitais |
 
-Em **Variables**, crie `DEPLOY_URL` com o domínio HTTPS confirmado na etapa 1, sem barra final (por exemplo `https://dmta.com.br`, somente se ele atender essa pasta). Deixe `DEPLOY_ENABLED` ausente por enquanto.
+Em **Variables**, crie `DEPLOY_URL` com o valor `https://dmta.com.br`, sem barra final. Deixe `DEPLOY_ENABLED` ausente por enquanto.
 
 Em **Settings > Environments**, crie `production`. Se o plano permitir, configure required reviewers para aprovar publicações e limite a branch a `main`. A trava inicial também funciona sem esse recurso: o job só publica com a variável de repositório `DEPLOY_ENABLED` igual a `true`. Secrets ausentes não são um mecanismo de autorização.
 
 ## 4. Primeira execução e rotina
 
 1. Revise e faça merge do PR para `main` quando estiver pronto. O push executará o build; o deploy continuará pulado enquanto não estiver habilitado.
-2. Confirme o domínio, inventário de arquivos, exclusões e backup. Confirme explicitamente que autoriza apagar os arquivos antigos da pasta pública com rsync.
+2. Confira o inventário de arquivos, exclusões e backup. Confirme explicitamente que autoriza apagar os arquivos antigos da pasta pública com rsync.
 3. Só então crie `DEPLOY_ENABLED` com valor `true` em **Variables**.
 4. Em **Actions > Build e deploy HostGator > Run workflow**, selecione `main` e execute. Se `master` ainda for o padrão e o botão não aparecer, use GitHub CLI autenticado: `gh workflow run deploy.yml --repo deyvidspindola/dmta.dev.br --ref main`.
 5. Acompanhe build/deploy e, se configurada, aprove a execução do environment `production`. O artifact inclui `.htaccess`; o rsync copia o conteúdo de `out/`, inclusive arquivos ocultos, para a pasta pública.
