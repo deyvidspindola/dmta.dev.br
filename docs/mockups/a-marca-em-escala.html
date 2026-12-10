@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Direção A — Marca em escala</title>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#222B25;--lime:#BCDD70;--paper:#F5F4EF;--line:#D9DAD2;--muted:#5E665F}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Schibsted Grotesk',sans-serif;background:var(--paper);color:var(--ink)}
+.wrap{padding:0 56px}
+header{display:flex;align-items:center;justify-content:space-between;height:88px}
+header img{height:26px}
+nav{display:flex;gap:40px;font-size:15px;font-weight:500}
+.wa{font-size:15px;font-weight:600;border-bottom:2px solid var(--lime);padding-bottom:2px}
+.kick{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:72px;display:flex;justify-content:space-between}
+h1{font-weight:800;font-size:clamp(64px,10.6vw,168px);line-height:.88;letter-spacing:-.055em;margin-top:28px}
+h1 .sq{display:inline-block;width:.17em;height:.17em;background:var(--lime);margin-left:.04em}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:64px;padding-bottom:56px;border-bottom:1px solid var(--line);align-items:end}
+.row p{font-size:20px;line-height:1.5;max-width:520px}
+.ctas{display:flex;gap:16px;justify-content:flex-end;align-items:center}
+.btn{background:var(--ink);color:var(--paper);padding:20px 28px;font-weight:600;font-size:16px;display:inline-flex;gap:14px;align-items:center}
+.btn i{width:10px;height:10px;background:var(--lime);display:inline-block}
+.ghost{font-weight:600;font-size:16px;padding:20px 8px}
+.foot{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);padding:20px 0}
+section.svc{padding:120px 0 120px}
+.svc-head{display:grid;grid-template-columns:1fr 2fr;gap:56px;margin-bottom:56px}
+.svc-head small{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.svc-head h2{font-size:56px;line-height:1;letter-spacing:-.04em;font-weight:800}
+.li{display:grid;grid-template-columns:1fr 2fr;gap:56px;padding:32px 0;border-top:1px solid var(--line);align-items:baseline}
+.li:last-child{border-bottom:1px solid var(--line)}
+.li span{font-size:14px;color:var(--muted)}
+.li div{display:flex;justify-content:space-between;gap:40px}
+.li h3{font-size:32px;letter-spacing:-.03em;font-weight:600;min-width:380px}
+.li p{font-size:17px;line-height:1.5;color:var(--muted);max-width:420px}
+.burger{display:none}
+@media (max-width:700px){
+ .wrap{padding:0 20px}
+ header{height:68px} header img{height:20px}
+ nav,.wa{display:none}
+ .burger{display:flex;gap:10px;align-items:center;font-weight:600;font-size:15px}
+ .burger b{width:22px;height:2px;background:var(--ink);box-shadow:0 7px 0 var(--ink)}
+ .kick{margin-top:40px;font-size:12px} .kick span:last-child{display:none}
+ h1{font-size:11.6vw;margin-top:20px;letter-spacing:-.05em}
+ .row{grid-template-columns:1fr;gap:28px;margin-top:32px;padding-bottom:28px}
+ .row p{font-size:17px}
+ .ctas{justify-content:flex-start;flex-direction:column-reverse;align-items:stretch;gap:4px}
+ .btn{justify-content:space-between}
+ .ghost{text-align:center;padding:14px}
+ .foot{font-size:13px}
+}
+</style></head><body>
+<div class="wrap">
+<header><img src="dmta-logo.png" alt="dmta."><nav><a>Serviços</a><a>Projetos</a><a>Como trabalhamos</a><a>Contato</a></nav><a class="wa">WhatsApp ↗</a><a class="burger">Menu <b></b></a></header>
+<div class="kick"><span>Sites · Sistemas · E-commerce · Sustentação</span><span>Paulínia, SP</span></div>
+<h1>Desenvolvimento<br>web para<br>empresas<span class="sq"></span></h1>
+<div class="row"><p>A DMTA desenvolve sites e sistemas web para pequenas e médias empresas, com contato direto do planejamento à entrega.</p>
+<div class="ctas"><a class="ghost">Ver serviços</a><a class="btn"><i></i>Conversar pelo WhatsApp</a></div></div>
+<div class="foot"><span>Contato direto com o desenvolvedor</span><span>Role ↓</span></div>
+<section class="svc">
+<div class="svc-head"><small>O que construímos</small><h2>Do site de apresentação<br>ao sistema da operação.</h2></div>
+<div class="li"><span>01</span><div><h3>Sites e landing pages</h3><p>Para apresentar a empresa e facilitar o contato, no computador e no celular.</p></div></div>
+<div class="li"><span>02</span><div><h3>E-commerce</h3><p>Lojas virtuais com catálogo organizado e caminho de compra claro.</p></div></div>
+<div class="li"><span>03</span><div><h3>Sistemas web</h3><p>Ferramentas sob medida para processos que hoje vivem em planilhas.</p></div></div>
+<div class="li"><span>04</span><div><h3>Integrações e sustentação</h3><p>Manutenção, evolução e conexão entre as ferramentas que você já usa.</p></div></div>
+</section>
+</div></body></html>
