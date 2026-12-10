@@ -2,7 +2,7 @@
 
 ## 1. Conferir destino e preservar o site atual
 
-O destino fixo é `/home1/deyvid87/dmta.dev.br`, usuário `deyvid87`. Conforme confirmado pelo proprietário, `dmta.dev.br` funciona e `dmta.com.br` aponta para essa mesma pasta. Uma publicação nesse destino atualiza o site servido pelos dois domínios. A URL oficial no código permanece `https://dmta.com.br`; use esse endereço no smoke test (`DEPLOY_URL`).
+O destino fixo é `/home1/deyvid87/dmta.dev.br/public`, usuário `deyvid87`. Conforme verificado no cPanel, `dmta.dev.br` funciona e `dmta.com.br` aponta para essa mesma pasta. Uma publicação nesse destino atualiza o site servido pelos dois domínios. A URL oficial no código permanece `https://dmta.com.br`; use esse endereço no smoke test (`DEPLOY_URL`).
 
 Não houve acesso ao servidor nesta migração. Antes de habilitar deploy, confira pelo Gerenciador de Arquivos (habilite mostrar arquivos ocultos) todo o conteúdo da pasta pública. O workflow preserva `.well-known/`, `cgi-bin/`, `error_log` e `.user.ini`. Identifique outros arquivos gerenciados pela hospedagem ou de outros sistemas e acrescente exclusões ao rsync antes de continuar. Não use `--delete-excluded`.
 
