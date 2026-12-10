@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>DMTA — Manual de identidade visual</title>
+<style>
+@font-face{font-family:"Familjen Grotesk";font-weight:400 700;src:url("fontes/familjen-grotesk-latin.woff2") format("woff2")}
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:"Familjen Grotesk",sans-serif;color:#222b25;font-size:10pt;line-height:1.5}
+.pg{width:210mm;height:297mm;padding:18mm 18mm 16mm;position:relative;overflow:hidden;page-break-after:always;display:flex;flex-direction:column}
+.pg:last-child{page-break-after:auto}
+.ft{position:absolute;left:18mm;right:18mm;bottom:9mm;display:flex;justify-content:space-between;font-size:8pt;color:#4f5a52}
+h1{font-size:40pt;line-height:1;letter-spacing:-.03em;font-weight:700}
+h2{font-size:22pt;line-height:1.05;letter-spacing:-.025em;font-weight:700;margin:0 0 4mm}
+h2 i{font-style:normal;display:inline-block;width:.32em;height:.32em;background:#bcdd70;outline:1.2pt solid #222b25;outline-offset:-1.2pt;margin-left:.06em}
+h3{font-size:12pt;font-weight:700;margin:6mm 0 2mm;letter-spacing:-.01em}
+p{margin:0 0 2.5mm;max-width:150mm}
+.soft{color:#4f5a52}
+small{font-size:8.5pt;color:#4f5a52}
+table{width:100%;border-collapse:collapse;font-size:9pt;margin:1mm 0 2mm}
+th{text-align:left;font-weight:600;color:#4f5a52;font-size:8pt;padding:1.6mm 2mm;border-bottom:1pt solid #222b25}
+td{padding:1.8mm 2mm;border-bottom:.5pt solid #d3dacb;vertical-align:top}
+code{font-family:inherit;font-weight:600;background:#e8ede2;padding:.2mm 1.2mm;border-radius:1mm;font-size:8.6pt}
+ul{padding-left:4.5mm;margin:1mm 0 2mm}li{margin:1mm 0}
+.sw{display:inline-block;width:3.2mm;height:3.2mm;vertical-align:-.5mm;margin-right:1.5mm;border:.5pt solid #00000030}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm}
+.tile{border-radius:4mm;display:grid;place-items:center;border:.5pt solid #d3dacb}
+.tile img{display:block}
+.cap{font-size:8pt;color:#4f5a52;margin-top:1.5mm}
+.cover{background:#222b25;color:#f5f3e9;padding:22mm 20mm}
+.cover .sub{color:#bcdd70;font-size:13pt;font-weight:600;margin-top:6mm}
+.chip{display:inline-block;border:1pt solid #222b25;border-radius:99px;padding:1mm 3.4mm;font-size:8.5pt;font-weight:600}
+.btn{display:inline-flex;align-items:center;gap:2mm;background:#222b25;color:#fff;border-radius:99px;padding:2.8mm 5mm;font-weight:600;font-size:10pt}
+.btn.l{background:#bcdd70;color:#222b25}
+.btn.o{background:#fff;color:#222b25;border:1pt solid #222b25}
+.mk{display:inline-block;width:2.6mm;height:2.6mm;background:#bcdd70;outline:.8pt solid #222b25;outline-offset:-.8pt}
+.big{font-size:12pt;line-height:1.45}
+.box{background:#e8ede2;border-radius:4mm;padding:5mm 6mm}
+.no{position:relative}
+.no::after{content:"";position:absolute;inset:0;background:linear-gradient(to top right,transparent calc(50% - .6pt),#d23c3c calc(50% - .6pt),#d23c3c calc(50% + .6pt),transparent calc(50% + .6pt))}
+</style>
+</head>
+<body>
+
+<!-- 1 capa -->
+<section class="pg cover">
+ <img src="logo/dmta-logo-claro.svg" style="width:72mm;margin-top:28mm">
+ <div style="margin-top:auto">
+  <h1 style="font-size:46pt">Manual de<br>identidade visual</h1>
+  <p class="sub">Logo, cores, tipografia, formas, imagens, redes sociais e voz.</p>
+  <p style="margin-top:14mm;color:#c9d1c2;font-size:9.5pt">Dmta Soluções em Tecnologia LTDA · Paulínia, SP · dmta.com.br<br>Versão 1.0 · dezembro de 2026</p>
+ </div>
+</section>
+
+<!-- 2 resumo -->
+<section class="pg">
+ <h2>Logo, ícone e cores em resumo<i></i></h2>
+ <div class="g2" style="margin-top:3mm">
+  <div><div class="tile" style="height:44mm;background:#fff"><img src="logo/dmta-logo-escuro.svg" style="width:56mm"></div><div class="cap">Principal: logo escuro em fundo claro.</div></div>
+  <div><div class="tile" style="height:44mm;background:#222b25;border:0"><img src="logo/dmta-logo-claro.svg" style="width:56mm"></div><div class="cap">Logo claro em fundo grafite.</div></div>
+  <div><div class="tile" style="height:30mm;background:#e8ede2"><img src="logo/dmta-logo-preto.svg" style="width:44mm"></div><div class="cap">Uma cor (preto): impressão, carimbo, documentos.</div></div>
+  <div><div class="tile" style="height:30mm;background:#4f5a52;border:0"><img src="logo/dmta-logo-branco.svg" style="width:44mm"></div><div class="cap">Uma cor (branco): sobre fotos ou cores onde o ponto sumiria.</div></div>
+ </div>
+ <div style="display:flex;gap:5mm;align-items:center;margin-top:6mm">
+  <img src="icones/dmta-icone-escuro-512.png" style="width:24mm;border-radius:50%">
+  <img src="icones/dmta-icone-claro-512.png" style="width:24mm;border-radius:50%;border:.5pt solid #d3dacb">
+  <img src="icones/dmta-icone-escuro-512.png" style="width:24mm;border-radius:5mm">
+  <p class="soft" style="font-size:9pt;margin:0">Ícone: o logo completo dentro de um quadrado, para foto de perfil, WhatsApp e app. Versão escura (principal) e clara.</p>
+ </div>
+ <div style="display:flex;height:16mm;margin-top:7mm;border-radius:3mm;overflow:hidden;font-size:8pt;font-weight:600">
+  <div style="flex:55;background:#fff;border:.5pt solid #d3dacb;padding:2mm 3mm">Branco<br><span class="soft">#FFFFFF · 55%</span></div>
+  <div style="flex:20;background:#e8ede2;padding:2mm 3mm">Sálvia<br><span class="soft">#E8EDE2 · 20%</span></div>
+  <div style="flex:17;background:#222b25;color:#f5f3e9;padding:2mm 3mm">Grafite<br>#222B25 · 17%</div>
+  <div style="flex:8;background:#bcdd70;padding:2mm 2mm">Limão<br>8%</div>
+ </div>
+ <div class="cap">Proporção aproximada das cores numa página do site ou peça típica.</div>
+ <h3 style="margin-top:7mm">Arquivos</h3>
+ <table>
+  <tr><th>Pasta</th><th>Conteúdo</th></tr>
+  <tr><td><code>docs/marca/logo/</code></td><td>Logo escuro, claro, preto e branco em SVG (vetor) e PNG transparente de 1980 px.</td></tr>
+  <tr><td><code>docs/marca/icones/</code></td><td>Ícone escuro e claro em SVG e PNG de 1080, 512, 180 e 32 px.</td></tr>
+  <tr><td><code>docs/marca/fontes/</code></td><td>Familjen Grotesk (licença livre OFL), também disponível no Google Fonts.</td></tr>
+  <tr><td><code>public/brand/</code></td><td>Logo e favicon usados pelo site.</td></tr>
+ </table>
+ <div class="ft"><span>DMTA · Manual de identidade visual</span><span>2</span></div>
+</section>
+
+<!-- 3 personalidade + logo -->
+<section class="pg">
+ <h2>1. Personalidade<i></i></h2>
+ <p class="big">A DMTA desenvolve sites e sistemas web para empresas de Paulínia e região. A marca é <b>clara, prática e próxima</b>: fala como quem resolve o problema da rotina do cliente, não como uma empresa de tecnologia distante.</p>
+ <table style="margin-top:3mm">
+  <tr><th>Somos</th><th>Não somos</th></tr>
+  <tr><td>Diretos: uma frase diz o que fazemos</td><td>Cheios de jargão ("soluções disruptivas", "stack", "SaaS")</td></tr>
+  <tr><td>Sóbrios: grafite, sálvia e um toque de limão</td><td>Azul corporativo, neon, gradientes e ícones 3D</td></tr>
+  <tr><td>Concretos: mostramos o projeto funcionando</td><td>Banco de imagens genérico e promessas vagas</td></tr>
+  <tr><td>Próximos: o cliente fala com quem desenvolve</td><td>Formais demais ou informais demais</td></tr>
+ </table>
+
+ <h2 style="margin-top:9mm">2. Logo<i></i></h2>
+ <p>O logo é a palavra <b>dmta</b> em letras minúsculas, desenhadas sob medida, com o <b>ponto quadrado limão</b>. O ponto é a assinatura da marca: representa o projeto entregue, o ponto final do trabalho bem feito.</p>
+ <h3>Construção e medidas</h3>
+ <div class="g2" style="align-items:center">
+  <div class="tile" style="height:50mm;background:#fff;position:relative">
+   <div style="position:relative;padding:7mm;border:.6pt dashed #a9cc55">
+    <img src="logo/dmta-logo-escuro.svg" style="width:58mm">
+   </div>
+   <small style="position:absolute;top:3mm;left:4mm">Área de proteção = altura do "a"</small>
+  </div>
+  <ul>
+   <li><b>Desenho:</b> letras próprias, sem fonte. Use sempre os arquivos; não redigite o logo.</li>
+   <li><b>Proporção:</b> cerca de 3,7 de largura para 1 de altura.</li>
+   <li><b>Ponto:</b> quadrado, alinhado à base das letras, em limão <code>#BCDD70</code>.</li>
+   <li><b>Área de proteção:</b> em volta do logo, deixe livre no mínimo a altura do "a" minúsculo.</li>
+   <li><b>Tamanho mínimo:</b> 80 px de largura na tela e 20 mm impresso. Abaixo disso, use o ícone.</li>
+  </ul>
+ </div>
+ <h3>Qual versão usar</h3>
+ <table>
+  <tr><th>Arquivo</th><th>Quando usar</th></tr>
+  <tr><td><code>dmta-logo-escuro</code></td><td><b>Principal.</b> Letras grafite e ponto limão, em fundos branco ou sálvia.</td></tr>
+  <tr><td><code>dmta-logo-claro</code></td><td>Letras creme <code>#F5F3E9</code> e ponto limão, em fundo grafite ou fotos escurecidas.</td></tr>
+  <tr><td><code>dmta-logo-preto</code></td><td>Tudo grafite: impressão em uma cor e peças em que o limão sumiria, como fundo limão.</td></tr>
+  <tr><td><code>dmta-logo-branco</code></td><td>Tudo branco: sobre fotos ou cores médias.</td></tr>
+ </table>
+ <div class="ft"><span>DMTA · Manual de identidade visual</span><span>3</span></div>
+</section>
+
+<!-- 4 ícone e não faça -->
+<section class="pg">
+ <h3 style="margin-top:0">Ícone: foto de perfil e app</h3>
+ <p>Em espaços quadrados ou redondos (Instagram, LinkedIn, WhatsApp, Google, app), use o ícone: o logo completo, centralizado, ocupando 66% da largura. Assim ele cabe inteiro dentro do recorte circular.</p>
+ <div style="display:flex;gap:6mm;align-items:flex-end;margin:3mm 0 2mm">
+  <div style="text-align:center"><img src="icones/dmta-icone-escuro-512.png" style="width:38mm;border-radius:50%"><div class="cap">Escuro (principal)</div></div>
+  <div style="text-align:center"><img src="icones/dmta-icone-claro-512.png" style="width:38mm;border-radius:50%;border:.5pt solid #d3dacb"><div class="cap">Claro</div></div>
+  <div style="text-align:center"><img src="icones/dmta-icone-escuro-180.png" style="width:14mm;border-radius:50%"><div class="cap">Tamanho real no feed</div></div>
+ </div>
+ <table>
+  <tr><th>Arquivo</th><th>Uso</th></tr>
+  <tr><td><code>dmta-icone-escuro-1080.png</code></td><td>Foto de perfil em todas as redes. Fundo grafite, letras creme, ponto limão.</td></tr>
+  <tr><td><code>dmta-icone-claro-1080.png</code></td><td>Alternativa sobre fundos escuros. Fundo sálvia, letras e ponto grafite, porque o limão some sobre o sálvia em tamanho pequeno.</td></tr>
+  <tr><td><code>-512 / -180 / -32</code></td><td>App, ícone do iPhone (180) e favicon (32).</td></tr>
+ </table>
+ <p class="soft" style="font-size:9pt">O favicon do site usa só o "d" limão sobre grafite (<code>public/brand/favicon.svg</code>), porque em 16 a 32 px o logo completo não é legível.</p>
+
+ <h3 style="margin-top:8mm">Não faça</h3>
+ <div class="g3" style="margin-bottom:3mm">
+  <div><div class="tile no" style="height:22mm;background:#fff"><img src="logo/dmta-logo-escuro.svg" style="width:34mm;transform:scaleX(1.4)"></div><div class="cap">Esticar ou distorcer</div></div>
+  <div><div class="tile no" style="height:22mm;background:#bcdd70;border:0"><img src="logo/dmta-logo-escuro.svg" style="width:34mm"></div><div class="cap">Ponto limão sobre fundo limão</div></div>
+  <div><div class="tile no" style="height:22mm;background:#fff"><img src="logo/dmta-logo-escuro.svg" style="width:34mm;transform:rotate(-10deg)"></div><div class="cap">Girar ou inclinar</div></div>
+  <div><div class="tile no" style="height:22mm;background:#2b4fd8;border:0"><img src="logo/dmta-logo-claro.svg" style="width:34mm"></div><div class="cap">Usar fora das cores da marca</div></div>
+  <div><div class="tile no" style="height:22mm;background:#fff;font-size:22pt;font-weight:700">DMTA.</div><div class="cap">Redigitar com fonte ou em maiúsculas</div></div>
+  <div><div class="tile no" style="height:22mm;background:#fff"><img src="logo/dmta-logo-escuro.svg" style="width:34mm;filter:drop-shadow(1.5mm 1.5mm 1mm #0006)"></div><div class="cap">Sombra, contorno ou efeito</div></div>
+ </div>
+ <ul class="soft" style="font-size:9pt">
+  <li>Não troque o ponto quadrado por um ponto redondo nem mude sua cor fora das versões acima.</li>
+  <li>Não coloque o logo sobre fotos sem escurecer ou clarear o fundo.</li>
+  <li>No texto corrido, escreva o nome em maiúsculas: <b>DMTA</b>. O logo minúsculo é só imagem.</li>
+ </ul>
+ <div class="ft"><span>DMTA · Manual de identidade visual</span><span>4</span></div>
+</section>
+
+<!-- 5 cores -->
+<section class="pg">
+ <h2>3. Cores<i></i></h2>
+ <p>Grafite, sálvia e branco formam a base. O limão é o destaque: aparece pouco e sempre marca o que importa.</p>
+ <h3>Principais</h3>
+ <div class="g2" style="grid-template-columns:repeat(4,1fr);gap:3mm">
+  <div><div style="height:26mm;background:#222b25;border-radius:3mm"></div><b>Grafite</b><br><small>#222B25 · RGB 34 43 37<br>Texto, títulos, fundos escuros</small></div>
+  <div><div style="height:26mm;background:#bcdd70;border-radius:3mm"></div><b>Limão</b><br><small>#BCDD70 · RGB 188 221 112<br>Ponto do logo, botões, destaques</small></div>
+  <div><div style="height:26mm;background:#e8ede2;border-radius:3mm"></div><b>Sálvia</b><br><small>#E8EDE2 · RGB 232 237 226<br>Fundos de seção e cartões</small></div>
+  <div><div style="height:26mm;background:#fff;border:.5pt solid #d3dacb;border-radius:3mm"></div><b>Branco</b><br><small>#FFFFFF<br>Fundo padrão de páginas</small></div>
+ </div>
+ <h3>Apoio</h3>
+ <table>
+  <tr><th>Nome</th><th>Hex</th><th>Uso</th></tr>
+  <tr><td>Grafite suave</td><td><span class="sw" style="background:#4f5a52"></span>#4F5A52</td><td>Texto secundário, legendas, descrições</td></tr>
+  <tr><td>Limão profundo</td><td><span class="sw" style="background:#a9cc55"></span>#A9CC55</td><td>Botão limão ao passar o mouse, fundo de peças de convite</td></tr>
+  <tr><td>Sálvia profunda</td><td><span class="sw" style="background:#dbe3d2"></span>#DBE3D2</td><td>Sálvia ao passar o mouse, áreas alternadas</td></tr>
+  <tr><td>Linha</td><td><span class="sw" style="background:#d3dacb"></span>#D3DACB</td><td>Bordas, divisórias e contornos de cartões</td></tr>
+  <tr><td>Creme</td><td><span class="sw" style="background:#f5f3e9"></span>#F5F3E9</td><td>Letras do logo claro e texto sobre grafite</td></tr>
+ </table>
+ <h3>Combinações e contraste (WCAG)</h3>
+ <table>
+  <tr><th>Texto sobre fundo</th><th>Contraste</th><th>Pode usar para</th></tr>
+  <tr><td><span class="sw" style="background:#222b25"></span>Grafite sobre branco</td><td>14,6 : 1</td><td>Qualquer texto</td></tr>
+  <tr><td><span class="sw" style="background:#222b25"></span>Grafite sobre sálvia</td><td>12,2 : 1</td><td>Qualquer texto</td></tr>
+  <tr><td><span class="sw" style="background:#f5f3e9"></span>Creme sobre grafite</td><td>13,1 : 1</td><td>Qualquer texto</td></tr>
+  <tr><td><span class="sw" style="background:#bcdd70"></span>Limão sobre grafite</td><td>9,5 : 1</td><td>Qualquer texto, inclusive pequeno</td></tr>
+  <tr><td><span class="sw" style="background:#222b25"></span>Grafite sobre limão</td><td>9,5 : 1</td><td>Botões, selos e títulos</td></tr>
+  <tr><td><span class="sw" style="background:#4f5a52"></span>Grafite suave sobre branco</td><td>7,2 : 1</td><td>Texto secundário</td></tr>
+  <tr><td><span class="sw" style="background:#4f5a52"></span>Grafite suave sobre sálvia</td><td>6,0 : 1</td><td>Texto secundário</td></tr>
+  <tr><td><span class="sw" style="background:#bcdd70"></span>Limão sobre branco ou sálvia</td><td>1,5 : 1</td><td><b>Nunca para texto.</b> Só formas com contorno grafite ou o ponto do logo.</td></tr>
+ </table>
+ <div class="ft"><span>DMTA · Manual de identidade visual</span><span>5</span></div>
+</section>
+
+<!-- 6 tipografia -->
+<section class="pg">
+ <h2>4. Tipografia<i></i></h2>
+ <p>Uma família só: <b>Familjen Grotesk</b>, de licença livre (OFL), no Google Fonts. Títulos em peso 700 com espaçamento apertado; textos em 400.</p>
+ <div class="box" style="margin:3mm 0">
+  <div style="font-size:36pt;font-weight:700;letter-spacing:-.045em;line-height:.95">Sites e sistemas feitos para a rotina da sua empresa.</div>
+  <div style="display:flex;gap:8mm;margin-top:6mm;font-size:20pt">
+   <span style="font-weight:400">Aa 400</span><span style="font-weight:500">Aa 500</span><span style="font-weight:600">Aa 600</span><span style="font-weight:700">Aa 700</span>
+  </div>
+  <div style="margin-top:4mm;font-size:11pt">ABCDEFGHIJKLMNOPQRSTUVWXYZ · abcdefghijklmnopqrstuvwxyz · 0123456789 · áéíóú ãõ ç</div>
+ </div>
+ <h3>Escala do site (px)</h3>
+ <table>
+  <tr><th>Estilo</th><th>Celular</th><th>Computador</th><th>Peso</th><th>Espaçamento</th><th>Altura de linha</th></tr>
+  <tr><td>Título de abertura</td><td>48</td><td>128</td><td>700</td><td>−0,05 em</td><td>0,9</td></tr>
+  <tr><td>Título de seção</td><td>40</td><td>64</td><td>700</td><td>−0,03 em</td><td>1,0</td></tr>
+  <tr><td>Título de cartão</td><td>26</td><td>26</td><td>600</td><td>−0,02 em</td><td>1,1</td></tr>
+  <tr><td>Texto de abertura</td><td>17</td><td>19</td><td>400</td><td>0</td><td>1,6</td></tr>
+  <tr><td>Texto corrido</td><td>16</td><td>17</td><td>400</td><td>0</td><td>1,65</td></tr>
+  <tr><td>Botão e menu</td><td>15</td><td>15</td><td>600</td><td>0</td><td>1</td></tr>
+  <tr><td>Rótulo e legenda</td><td>13</td><td>13</td><td>500</td><td>0</td><td>1,4</td></tr>
+ </table>
+ <h3>Regras</h3>
+ <ul>
+  <li>Títulos curtos, no máximo três linhas, sempre em frase normal (só a primeira letra maiúscula).</li>
+  <li>Texto corrido com no máximo 70 caracteres por linha e nunca abaixo de 13 px na tela ou 8 pt impresso.</li>
+  <li>Destaque com peso (600 ou 700), não com itálico, sublinhado ou cor.</li>
+  <li>Sem maiúsculas com letras espaçadas e sem fontes monoespaçadas.</li>
+  <li>Alternativa quando a fonte não carregar: <code>ui-sans-serif, system-ui, sans-serif</code>.</li>
+ </ul>
+ <h3>Em peças de redes sociais (1080 px)</h3>
+ <p class="soft">Título de capa 96 a 112 px, título interno 78 px, texto 40 a 44 px, rótulos 30 px.</p>
+ <div class="ft"><span>DMTA · Manual de identidade visual</span><span>6</span></div>
+</section>
+
+<!-- 7 espaço, formas, componentes -->
+<section class="pg">
+ <h2>5. Espaço e grade<i></i></h2>
+ <ul>
+  <li><b>Largura máxima:</b> 1392 px para blocos de cor, 1240 px para o conteúdo.</li>
+  <li><b>Margens laterais:</b> 20 px no celular, 56 px no computador.</li>
+  <li><b>Base de medidas:</b> múltiplos de 4 px (escala do Tailwind). Espaço entre seções de 72 a 80 px; entre blocos, 32 px.</li>
+  <li><b>Grade:</b> 1 coluna no celular e 2 colunas a partir de 768 px, para projetos e etapas.</li>
+ </ul>
+ <h2 style="margin-top:7mm">6. Formas, bordas e sombras<i></i></h2>
+ <table>
+  <tr><th>Elemento</th><th>Canto</th><th>Borda</th><th>Sombra</th></tr>
+  <tr><td>Botões, selos, menu</td><td>Pílula (999 px)</td><td>Opcional, 1 px grafite</td><td>Nenhuma</td></tr>
+  <tr><td>Blocos de seção (sálvia, grafite)</td><td>22 px celular, 28 px computador</td><td>Nenhuma</td><td>Nenhuma</td></tr>
+  <tr><td>Cartões</td><td>12 a 16 px</td><td>1 px <code>#D3DACB</code></td><td>Nenhuma</td></tr>
+  <tr><td>Capturas de tela</td><td>12 a 22 px</td><td>Moldura de navegador ou celular</td><td>Sombra sólida deslocada, 15% grafite, sem desfoque</td></tr>
+  <tr><td>Marcador</td><td>Quadrado, sem canto</td><td>1 px grafite</td><td>Nenhuma</td></tr>
+ </table>
+ <p class="soft" style="font-size:9pt">O <b>quadrado limão com contorno grafite</b> <span class="mk"></span> repete o ponto do logo e é o elemento gráfico da marca: marcador de lista, sinal antes de rótulos e fim de títulos em peças.</p>
+ <h2 style="margin-top:7mm">7. Componentes<i></i></h2>
+ <div style="display:flex;flex-wrap:wrap;gap:4mm;align-items:center;margin:3mm 0 4mm">
+  <span class="btn">Conversar no WhatsApp →</span>
+  <span class="btn l">Solicite um orçamento</span>
+  <span class="btn o">Ver projeto</span>
+  <span class="chip">Desenvolvimento web · Paulínia, SP</span>
+  <span style="font-size:9pt;font-weight:500"><span class="mk" style="margin-right:2mm"></span>Rótulo com marcador</span>
+ </div>
+ <ul>
+  <li><b>Botão principal:</b> fundo grafite, texto branco, 600, pílula, altura mínima 44 px. Ao passar o mouse, fundo limão e texto grafite.</li>
+  <li><b>Botão de destaque:</b> fundo limão e texto grafite, só para a ação mais importante da página.</li>
+  <li><b>Botão secundário:</b> fundo branco, contorno 1 px grafite.</li>
+  <li><b>Foco do teclado:</b> contorno 2 px grafite, afastado 3 px. Nunca remover.</li>
+  <li><b>Seleção de texto:</b> fundo limão, texto grafite.</li>
+  <li><b>Serviços:</b> seções expansíveis com título 600 e sinal de abrir à direita.</li>
+ </ul>
+ <div class="ft"><span>DMTA · Manual de identidade visual</span><span>7</span></div>
+</section>
+
+<!-- 8 imagens, movimento -->
+<section class="pg">
+ <h2>8. Imagens<i></i></h2>
+ <p>A DMTA mostra trabalho real. A imagem principal é sempre uma <b>captura de tela verdadeira</b> de um projeto no ar, dentro de uma moldura simples de navegador ou celular.</p>
+ <div class="g2" style="margin:3mm 0 3mm;align-items:end">
+  <div style="border:1.2pt solid #222b25;border-radius:3mm;overflow:hidden;box-shadow:2.5mm 2.5mm 0 #222b2526">
+   <div style="height:6mm;background:#e8ede2;border-bottom:1.2pt solid #222b25;display:flex;align-items:center;gap:1.2mm;padding:0 2.5mm"><span style="width:1.6mm;height:1.6mm;border-radius:50%;background:#bcc7b6"></span><span style="width:1.6mm;height:1.6mm;border-radius:50%;background:#bcc7b6"></span><span style="width:1.6mm;height:1.6mm;border-radius:50%;background:#bcc7b6"></span><span style="margin-left:2mm;background:#fff;border-radius:9px;padding:0 3mm;font-size:6.5pt;font-weight:600">usemarquei.com.br</span></div>
+   <img src="../../public/images/projetos/marquei-1240.webp" style="display:block;width:100%">
+  </div>
+  <ul style="font-size:9pt">
+   <li><b>Use:</b> capturas reais, sem montagem, com avisos de cookies fechados e dados de exemplo (nunca dados de clientes).</li>
+   <li><b>Moldura:</b> barra sálvia com três pontos e o endereço do site, contorno grafite e sombra sólida deslocada.</li>
+   <li><b>Fotos:</b> pessoas reais trabalhando, luz natural, cores calmas. Sempre com autorização.</li>
+   <li><b>Evite:</b> banco de imagens genérico, mãos em teclados, telas com código, robôs, ilustrações 3D e mockups com reflexo.</li>
+  </ul>
+ </div>
+ <h2 style="margin-top:7mm">9. Movimento<i></i></h2>
+ <ul>
+  <li><b>Curva padrão:</b> <code>cubic-bezier(0.2, 0.7, 0.2, 1)</code>, saída suave.</li>
+  <li><b>Abertura do site:</b> as linhas do título sobem 0,3 em em 700 ms, com 55 ms entre palavras; a captura do projeto sobe 48 px em 1000 ms.</li>
+  <li><b>Interface:</b> mudanças de cor em botões e links em 200 a 300 ms.</li>
+  <li><b>Vídeos e reels:</b> cortes secos e telas reais rolando; sem transições giratórias ou efeitos de brilho.</li>
+  <li><b>Sempre</b> respeitar a preferência "reduzir movimento" do aparelho: sem animação, conteúdo já visível.</li>
+ </ul>
+ <h2 style="margin-top:7mm">10. Redes sociais<i></i></h2>
+ <table>
+  <tr><th>Item</th><th>Regra</th></tr>
+  <tr><td>Foto de perfil</td><td><code>dmta-icone-escuro-1080.png</code> em todas as redes</td></tr>
+  <tr><td>Nome e usuário</td><td>Nome "DMTA | Sites e Sistemas Web". Usuário igual ao domínio sempre que possível.</td></tr>
+  <tr><td>Bio</td><td>Desenvolvimento de sites e sistemas web para empresas. Projetos sob medida em Paulínia, SP. Solicite seu orçamento no site: dmta.com.br</td></tr>
+  <tr><td>Posts</td><td>1080 × 1350 px (4:5). Logo pequeno no alto à esquerda, número do slide à direita.</td></tr>
+  <tr><td>Stories e reels</td><td>1080 × 1920 px. Texto fora dos 250 px de cima e de baixo.</td></tr>
+  <tr><td>Fundo por tipo de post</td><td>Capa e encerramento em grafite; conteúdo em branco ou sálvia; convite em limão.</td></tr>
+ </table>
+ <div class="ft"><span>DMTA · Manual de identidade visual</span><span>8</span></div>
+</section>
+
+<!-- 9 voz, checklist -->
+<section class="pg">
+ <h2>11. Voz e escrita<i></i></h2>
+ <ul>
+  <li>Português do Brasil, frases curtas, "você" e ordem direta.</li>
+  <li>Fale do problema do cliente antes da tecnologia: "processos que hoje dependem de planilhas e mensagens", não "ERP customizado".</li>
+  <li>Sempre que citar um serviço, dê um exemplo concreto do que ele resolve.</li>
+  <li>Uma ação clara por peça: conversar no WhatsApp ou solicitar orçamento no site.</li>
+  <li>Sem promessas de resultado, números inventados ou depoimentos que não existam.</li>
+  <li>Emojis só em stories e respostas, nunca na bio, no site ou em propostas.</li>
+ </ul>
+ <table style="margin-top:3mm">
+  <tr><th>Assim</th><th>Não assim</th></tr>
+  <tr><td>Sites e sistemas feitos para a rotina da sua empresa.</td><td>Soluções digitais inovadoras para alavancar seu negócio.</td></tr>
+  <tr><td>Você acompanha as prévias e valida as decisões.</td><td>Metodologia ágil com entregas incrementais.</td></tr>
+  <tr><td>Seu próximo projeto começa numa conversa.</td><td>Entre em contato para mais informações.</td></tr>
+ </table>
+ <p class="soft" style="font-size:9pt">Termos da marca: <b>DMTA</b> (sempre em maiúsculas no texto), <b>site institucional</b>, <b>landing page</b>, <b>loja virtual</b>, <b>sistema web</b>, <b>orçamento</b>, <b>projeto</b>.</p>
+
+ <h2 style="margin-top:8mm">12. Checklist antes de publicar<i></i></h2>
+ <ul style="list-style:none;padding:0">
+  <li>☐ Logo a partir dos arquivos, na versão certa para o fundo e com área de proteção.</li>
+  <li>☐ Só as cores deste manual; limão nunca como cor de texto sobre fundo claro.</li>
+  <li>☐ Familjen Grotesk em todos os textos, títulos em frase normal.</li>
+  <li>☐ Contraste conferido na tabela da seção 3.</li>
+  <li>☐ Imagens de projetos reais, sem dados de clientes.</li>
+  <li>☐ Uma ação clara, com WhatsApp (19) 98262-4408 ou dmta.com.br.</li>
+  <li>☐ Texto revisado conforme a seção 11, sem jargão nem promessa vaga.</li>
+  <li>☐ No site: foco do teclado visível e animações respeitando "reduzir movimento".</li>
+ </ul>
+ <div class="box" style="margin-top:auto;margin-bottom:8mm;display:flex;justify-content:space-between;align-items:center;background:#222b25;color:#f5f3e9">
+  <img src="logo/dmta-logo-claro.svg" style="width:34mm">
+  <div style="font-size:9pt;text-align:right">Dmta Soluções em Tecnologia LTDA · Paulínia, SP<br>dmta.com.br · contato@dmta.dev.br · (19) 98262-4408</div>
+ </div>
+ <div class="ft"><span>DMTA · Manual de identidade visual</span><span>9</span></div>
+</section>
+</body>
+</html>
