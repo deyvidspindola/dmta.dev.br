@@ -55,7 +55,7 @@ const jsonLd = {
   taxID: site.cnpj,
   url: site.url,
   email: site.email,
-  telephone: "+55 19 98262-4408",
+  telephone: "+55 19 98612-2530",
   logo: `${site.url}/brand/dmta-wordmark.svg`,
   address: {
     "@type": "PostalAddress",
